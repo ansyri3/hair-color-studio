@@ -1,0 +1,1875 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#F4ECE8">
+<title>헤어 &amp; 퍼스널 컬러 스튜디오</title>
+<meta name="description" content="내 사진으로 16가지 헤어스타일과 퍼스널 컬러를 테스트하고, 은은한 라운지 음악과 함께 나만의 스타일을 찾아보세요.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="헤어 &amp; 퍼스널 컬러 스튜디오">
+<meta property="og:title" content="헤어 &amp; 퍼스널 컬러 스튜디오">
+<meta property="og:description" content="내 사진으로 16가지 헤어스타일과 퍼스널 컬러를 테스트하고, 은은한 라운지 음악과 함께 나만의 스타일을 찾아보세요.">
+<meta property="og:url" content="https://ansyri3.github.io/hair-color-studio/">
+<meta property="og:image" content="https://ansyri3.github.io/hair-color-studio/assets/og-cover.jpg">
+<meta property="og:image:secure_url" content="https://ansyri3.github.io/hair-color-studio/assets/og-cover.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="은은한 핑크빛 배경 위 우아한 웨이브 헤어스타일의 여성 상반신">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="헤어 &amp; 퍼스널 컬러 스튜디오">
+<meta name="twitter:description" content="내 사진으로 16가지 헤어스타일과 퍼스널 컬러를 테스트하고, 은은한 라운지 음악과 함께 나만의 스타일을 찾아보세요.">
+<meta name="twitter:image" content="https://ansyri3.github.io/hair-color-studio/assets/og-cover.jpg">
+<link rel="canonical" href="https://ansyri3.github.io/hair-color-studio/">
+<style>
+/* ==================================================================
+   이 페이지가 될 수 있는 세 가지 모습
+   ① 리넨 표지를 넘기는 룩북 — 16장의 인물 사진이 한 장씩 넘어가는 카탈로그
+   ② 살롱의 원형 거울과 드레이프 부스 — 얼굴을 가운데 두고 색 천을 둘러 보는 자리
+   ③ 벨벳 색 견본 부채 — 손에 쥐고 펼쳐 보는 팬 모양의 색 칩
+   고른 것: ② 살롱의 거울·드레이프 부스.
+   얼굴은 언제나 둥근 거울 안에 있고, 색은 천(드레이프)처럼 링으로 둘러진다.
+   바탕은 블러시 크림(#F4ECE8), 포인트는 와인 버건디(#5C1E2A) 하나, 카드는 아이보리(#FFFCFA) 종이.
+   배열: 맨 위 살롱 간판 같은 제목 띠, 아래 4칸 고정 내비게이션(스타일·거울 앞·퍼스널 컬러·보관함).
+================================================================== */
+:root{
+  --bg:#F4ECE8;
+  --bg-2:#EFE3DE;
+  --wine:#5C1E2A;
+  --wine-deep:#43141E;
+  --wine-soft:#F3E4E6;
+  --card:#FFFCFA;
+  --line:#E2D4CE;
+  --ink:#2C1B1E;
+  --ink-2:#6A5357;
+  --shadow:0 12px 34px rgba(92,30,42,.10);
+  --shadow-sm:0 2px 10px rgba(92,30,42,.07);
+  --nav-h:62px;
+  --serif:Hahmlet, 'Pretendard', serif;
+  --sans:Pretendard, system-ui, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%; scroll-behavior:smooth}
+[hidden]{display:none !important}
+html.locked, html.locked body{overflow:hidden}
+body{
+  margin:0; min-height:100vh; color:var(--ink); font-family:var(--sans);
+  font-size:16.5px; line-height:1.62; word-break:keep-all; overflow-wrap:break-word;
+  -webkit-tap-highlight-color:transparent;
+  background:
+    radial-gradient(900px 420px at 88% -6%, rgba(255,252,250,.95), rgba(255,252,250,0) 70%),
+    radial-gradient(700px 440px at -12% 24%, rgba(92,30,42,.07), rgba(92,30,42,0) 70%),
+    var(--bg);
+  background-attachment:fixed;
+  padding-bottom:calc(var(--nav-h) + 32px + env(safe-area-inset-bottom));
+}
+button{font-family:inherit; color:inherit; cursor:pointer}
+button:disabled{opacity:.45; cursor:default}
+img{max-width:100%}
+:focus-visible{outline:2px solid var(--wine); outline-offset:2px; border-radius:6px}
+.vh{position:absolute !important; width:1px; height:1px; margin:-1px; padding:0; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; border:0; opacity:0}
+
+/* ---------- 머리띠 ---------- */
+.top{position:sticky; top:0; z-index:30; background:rgba(244,236,232,.92); backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px); border-bottom:1px solid var(--line)}
+.top-in{max-width:1040px; margin:0 auto; padding:10px 16px; display:flex; align-items:center; gap:8px 14px; flex-wrap:wrap}
+.brand{flex:1 1 180px; min-width:0}
+.brand-title{margin:0; font-family:var(--serif); font-weight:700; font-size:clamp(18px, 4.6vw, 25px); line-height:1.25; color:var(--wine); letter-spacing:-.01em}
+.brand-sub{margin:2px 0 0; font-size:12.5px; line-height:1.4; color:var(--ink-2); display:none}
+.sound{display:flex; align-items:center; gap:6px; flex:none; margin-left:auto}
+.snd-btn{min-height:44px; min-width:44px; padding:0 14px; border-radius:999px; border:1px solid var(--wine); background:var(--card); color:var(--wine); font-weight:700; font-size:13.5px; display:inline-flex; align-items:center; gap:6px; white-space:nowrap; transition:background .18s, color .18s}
+.snd-btn svg{width:18px; height:18px; flex:none}
+.snd-btn{padding:0 12px}
+.snd-label{display:none}
+.snd-mini{display:inline}
+.snd-btn[aria-pressed="true"] .when-off{display:none}
+.snd-btn[aria-pressed="false"] .when-on{display:none}
+.vol{display:none}
+.snd-btn[aria-pressed="true"]{background:var(--wine); color:#FFF8F4}
+.vol{align-items:center; gap:4px; font-size:12px; color:var(--ink-2)}
+.vol input{width:76px; height:44px; margin:0; accent-color:var(--wine)}
+@media (min-width:640px){
+  .snd-btn{padding:0 14px}
+  .snd-label{display:inline}
+  .snd-mini{display:none}
+  .vol{display:flex}
+  .brand-sub{display:block}
+}
+.vol span{min-width:32px; text-align:right; font-variant-numeric:tabular-nums}
+
+/* ---------- 본문 ---------- */
+.main{max-width:1040px; margin:0 auto; padding:14px 16px 0}
+.tab{min-width:0; animation:fade .22s ease}
+@keyframes fade{from{opacity:.35; transform:translateY(4px)} to{opacity:1; transform:none}}
+#tab-studio, #tab-color, #tab-saved{max-width:760px; margin:0 auto}
+.panel{background:var(--card); border:1px solid var(--line); border-radius:22px; padding:18px 16px; box-shadow:var(--shadow-sm); margin:0 0 14px; min-width:0}
+.intro{padding:6px 4px 10px}
+.hero{margin:2px 0 16px; padding:8px 8px 14px; border-radius:28px; background:linear-gradient(135deg, #F9E8EC 0%, #F1D6DD 46%, #F7E4E8 100%); border:1px solid rgba(255,255,255,.78); box-shadow:0 18px 44px rgba(92,30,42,.13)}
+.hero-img{display:block; width:100%; aspect-ratio:16/9; object-fit:cover; border-radius:20px; background:#EED5DB; box-shadow:0 8px 22px rgba(92,30,42,.10)}
+.hero-cap{margin:12px 8px 0; text-align:center; font-family:var(--serif); font-weight:700; font-size:clamp(15.5px, 3.4vw, 19px); line-height:1.45; color:var(--wine); letter-spacing:-.01em}
+.hero-cap small{display:block; margin-top:4px; font-family:var(--sans); font-weight:500; font-size:13px; line-height:1.5; color:var(--ink-2); letter-spacing:0}
+@media (min-width:700px){ .hero{padding:10px 10px 16px; border-radius:30px} .hero-img{border-radius:22px; aspect-ratio:16/8.2; max-height:520px} }
+.sec-title{margin:2px 0 6px; font-family:var(--serif); font-weight:700; font-size:clamp(24px, 5.4vw, 33px); line-height:1.25; letter-spacing:-.02em; color:var(--ink)}
+.sec-title .tick{color:var(--wine)}
+.sec-text{margin:0 0 8px; font-size:15.5px; line-height:1.68; color:var(--ink-2)}
+.sec-text:last-child{margin-bottom:0}
+.grp-title{margin:0 0 8px; font-family:var(--serif); font-size:19px; font-weight:700; color:var(--wine); display:flex; align-items:baseline; gap:4px 8px; flex-wrap:wrap; line-height:1.35}
+.grp-hint{font-family:var(--sans); font-size:12.5px; font-weight:500; color:var(--ink-2)}
+.grp-text{margin:-2px 0 10px; font-size:14px; line-height:1.6; color:var(--ink-2)}
+.muted{margin:2px 0; font-size:14.5px; line-height:1.65; color:var(--ink-2)}
+.link-btn{border:0; background:none; padding:4px 2px; min-height:44px; color:var(--wine); font-size:14.5px; font-weight:700; text-decoration:underline; text-underline-offset:3px}
+
+/* ---------- 버튼 ---------- */
+.btn{display:inline-flex; align-items:center; justify-content:center; gap:8px; min-height:50px; padding:0 22px; border-radius:999px; border:1.5px solid transparent; font-size:16px; font-weight:700; text-decoration:none; text-align:center; line-height:1.3; transition:transform .12s ease, background .15s, box-shadow .15s; user-select:none; -webkit-user-select:none}
+.btn:active{transform:scale(.975)}
+.btn.primary{background:var(--wine); color:#FFF8F4; box-shadow:0 6px 16px rgba(92,30,42,.24)}
+.btn.ghost{background:var(--card); color:var(--wine); border-color:var(--wine)}
+.btn.wide{width:100%}
+.btn.sm{min-height:46px; padding:0 18px; font-size:15px}
+label.btn{cursor:pointer}
+.btn[aria-pressed="true"]{background:var(--wine); color:#FFF8F4; border-color:var(--wine)}
+
+/* ---------- 1. 카탈로그 ---------- */
+.filters{display:flex; flex-direction:column; gap:6px; margin:0 0 4px; min-width:0}
+.chips{display:flex; gap:8px; overflow-x:auto; padding:2px 2px 4px; scrollbar-width:none; min-width:0}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none; min-height:44px; padding:0 16px; border-radius:999px; border:1px solid var(--line); background:var(--card); color:var(--ink); font-size:15px; font-weight:600; white-space:nowrap; transition:background .15s, color .15s, border-color .15s}
+.chip[aria-pressed="true"]{background:var(--wine); border-color:var(--wine); color:#FFF8F4}
+.fav-filter{align-self:flex-start}
+.count{margin:4px 4px 10px; font-size:13.5px; color:var(--ink-2)}
+.grid{display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:12px}
+.card{position:relative; min-width:0; background:var(--card); border:1px solid var(--line); border-radius:18px; padding:8px 8px 10px; box-shadow:var(--shadow-sm); transition:box-shadow .16s, border-color .16s}
+.card.is-fav{border-color:rgba(92,30,42,.42); box-shadow:0 4px 16px rgba(92,30,42,.12)}
+.card-open{display:block; width:100%; border:0; background:none; padding:0; text-align:left; border-radius:12px}
+.card-img{display:block; width:100%; aspect-ratio:1/1; object-fit:cover; border-radius:12px; background:#E9DEDA; transition:transform .18s ease}
+.card-open:active .card-img{transform:scale(.97)}
+.card-cap{display:flex; align-items:baseline; gap:6px; padding:8px 4px 0}
+.card-no{flex:none; font-family:var(--serif); font-size:12.5px; font-weight:700; color:var(--wine); letter-spacing:.02em}
+.card-name{font-size:15px; font-weight:700; line-height:1.32; color:var(--ink)}
+.card-tag{display:block; padding:1px 4px 0; font-size:12.5px; line-height:1.4; color:var(--ink-2)}
+.fav-btn{position:absolute; top:14px; right:14px; width:44px; height:44px; border-radius:50%; border:1px solid rgba(92,30,42,.2); background:rgba(255,252,250,.94); display:flex; align-items:center; justify-content:center; color:var(--wine); box-shadow:0 2px 8px rgba(44,27,30,.14); transition:background .15s, transform .12s}
+.fav-btn:active{transform:scale(.92)}
+.fav-btn svg{width:22px; height:22px; fill:none; stroke:currentColor; stroke-width:1.7; stroke-linejoin:round}
+.fav-btn[aria-pressed="true"]{background:var(--wine); color:#FFF8F4; border-color:var(--wine)}
+.fav-btn[aria-pressed="true"] svg{fill:currentColor}
+.empty-note{padding:22px 18px; text-align:center; color:var(--ink-2); font-size:15px; line-height:1.65}
+
+/* ---------- 상세 시트 ---------- */
+.sheet-back{position:fixed; inset:0; z-index:60; background:rgba(44,27,30,.52); display:flex; align-items:flex-end; justify-content:center}
+.sheet{width:100%; max-width:560px; max-height:92vh; overflow-y:auto; -webkit-overflow-scrolling:touch; background:var(--card); border-radius:26px 26px 0 0; padding:18px 18px calc(24px + env(safe-area-inset-bottom)); box-shadow:0 -12px 44px rgba(44,27,30,.28); animation:sheetUp .26s ease}
+@keyframes sheetUp{from{transform:translateY(44px); opacity:0} to{transform:none; opacity:1}}
+.sheet-top{display:flex; align-items:flex-start; gap:10px; margin:0 0 12px}
+.sheet-head{flex:1; min-width:0}
+.sheet-no{font-family:var(--serif); font-size:14px; font-weight:700; color:var(--wine)}
+.sheet-name{margin:0; font-family:var(--serif); font-size:28px; font-weight:700; line-height:1.22; color:var(--ink); letter-spacing:-.01em}
+.sheet-en{margin:2px 0 0; font-size:13px; color:var(--ink-2); letter-spacing:.03em}
+.icon-btn{flex:none; width:44px; height:44px; border-radius:50%; border:1px solid var(--line); background:var(--card); color:var(--wine); display:flex; align-items:center; justify-content:center}
+.icon-btn svg{width:20px; height:20px}
+.sheet-img{display:block; width:100%; max-height:52vh; aspect-ratio:1/1; object-fit:cover; border-radius:18px; background:#E9DEDA; border:1px solid var(--line)}
+.sheet-tag{margin:14px 0 4px; font-size:17px; font-weight:800; color:var(--wine)}
+.sheet-desc{margin:0 0 14px; font-size:15.5px; line-height:1.72; color:var(--ink)}
+.info-box{border:1px solid var(--line); border-radius:18px; background:#FFFEFD; padding:4px 14px; margin:0 0 12px}
+.info-row{display:grid; grid-template-columns:76px 1fr; gap:10px; padding:10px 0; border-top:1px solid var(--line); font-size:15px; line-height:1.55}
+.info-row:first-child{border-top:0}
+.info-row dt{font-weight:700; color:var(--wine)}
+.info-row dd{margin:0; min-width:0; color:var(--ink)}
+.info-sub{display:block; margin-top:2px; font-size:13px; color:var(--ink-2); line-height:1.55}
+.dots{display:inline-block; letter-spacing:2px; color:var(--wine); font-size:13px}
+.dots .off{color:#CDB9B6}
+.sheet-h4{margin:14px 0 8px; font-family:var(--serif); font-size:17px; font-weight:700; color:var(--ink)}
+.color-chips{display:flex; flex-wrap:wrap; gap:8px}
+.color-chip{display:inline-flex; align-items:center; gap:7px; min-height:40px; padding:4px 14px 4px 8px; border-radius:999px; border:1px solid var(--line); background:#FFFEFD; font-size:14.5px; font-weight:600; color:var(--ink)}
+.color-chip i{width:24px; height:24px; border-radius:50%; flex:none; border:1px solid rgba(44,27,30,.16)}
+.say-box{margin:4px 0 16px; padding:12px 14px; border-left:3px solid var(--wine); border-radius:0 14px 14px 0; background:var(--wine-soft)}
+.say-box b{display:block; font-size:12.5px; color:var(--wine); margin-bottom:2px}
+.say-box p{margin:0; font-size:15px; line-height:1.6; color:var(--ink)}
+.sheet-actions{display:flex; flex-direction:column; gap:8px}
+
+/* ---------- 2. 거울 앞 ---------- */
+.upload-row{display:flex; flex-wrap:wrap; gap:10px; margin:12px 0 10px}
+.privacy{display:flex; align-items:center; gap:6px; margin:0; font-size:13px; color:var(--ink-2)}
+.privacy svg{width:15px; height:15px; flex:none; color:var(--wine)}
+.board{display:grid; grid-template-columns:1fr 1fr; gap:10px; margin:0 0 6px}
+.pane{min-width:0}
+.stage{position:relative; overflow:hidden; aspect-ratio:1/1; border-radius:18px; background:#EADDD8; isolation:isolate; border:1px solid var(--line); box-shadow:var(--shadow-sm)}
+.stage img{position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:50% 30%; transform-origin:center center; will-change:transform}
+.stage .tint{position:absolute; inset:0; mix-blend-mode:color; opacity:0; pointer-events:none}
+.stage-empty{position:absolute; inset:0; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:8px; padding:14px; text-align:center; color:var(--ink-2); font-size:13.5px; line-height:1.5; background:repeating-linear-gradient(135deg, rgba(92,30,42,.04) 0 10px, rgba(92,30,42,0) 10px 20px), #FBF4F0}
+.stage-empty svg{width:30px; height:30px; color:var(--wine); opacity:.75}
+.pane-label{margin:8px 2px 0; font-size:15px; font-weight:700; color:var(--ink); text-align:center; white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+.pane-label small{display:block; font-weight:500; font-size:12px; color:var(--ink-2)}
+.strip-wrap{margin:6px 0 14px; min-width:0}
+.strip{display:flex; gap:10px; overflow-x:auto; padding:6px 2px 8px; scroll-snap-type:x proximity; -webkit-overflow-scrolling:touch; min-width:0}
+.strip::-webkit-scrollbar{height:4px}
+.strip::-webkit-scrollbar-thumb{background:var(--line); border-radius:4px}
+.strip-btn{flex:0 0 auto; width:64px; min-height:88px; padding:0; border:0; background:none; display:flex; flex-direction:column; align-items:center; gap:4px; font-size:12.5px; font-weight:700; color:var(--ink-2); scroll-snap-align:center}
+.strip-btn img{width:64px; height:64px; object-fit:cover; border-radius:14px; border:2px solid transparent; transition:border-color .15s, transform .15s; background:#EADDD8; display:block}
+.strip-btn[aria-pressed="true"]{color:var(--wine)}
+.strip-btn[aria-pressed="true"] img{border-color:var(--wine); transform:scale(1.04)}
+.slider-row{display:grid; grid-template-columns:78px minmax(0,1fr) 68px; align-items:center; gap:8px; margin:0 0 2px}
+.slider-label{font-size:14.5px; font-weight:600; color:var(--ink)}
+.slider-row input[type="range"]{width:100%; height:44px; margin:0; accent-color:var(--wine)}
+.slider-val{font-size:13px; color:var(--ink-2); text-align:right; font-variant-numeric:tabular-nums; white-space:nowrap}
+.tint-row{display:flex; flex-wrap:wrap; gap:8px; margin:0 0 8px}
+.tint-chip{min-height:46px; display:inline-flex; align-items:center; gap:7px; padding:0 13px 0 8px; border-radius:999px; border:1.5px solid var(--line); background:var(--card); font-size:14.5px; font-weight:600; color:var(--ink); transition:border-color .15s, background .15s}
+.tint-chip i{width:24px; height:24px; border-radius:50%; border:1px solid rgba(44,27,30,.16); flex:none; display:block}
+.tint-chip.no i{background:linear-gradient(135deg, #fff 44%, #D3C1BB 45%, #D3C1BB 55%, #fff 56%)}
+.tint-chip[aria-pressed="true"]{border-color:var(--wine); background:var(--wine-soft); color:var(--wine); box-shadow:0 0 0 1.5px var(--wine) inset}
+.field{display:flex; gap:8px; flex-wrap:wrap}
+.text-input{flex:1 1 200px; min-width:0; min-height:50px; padding:0 16px; border-radius:16px; border:1.5px solid var(--line); background:#fff; font:inherit; font-size:16px; color:var(--ink)}
+.text-input::placeholder{color:#8A7377}
+.text-input:focus{outline:none; border-color:var(--wine); box-shadow:0 0 0 3px rgba(92,30,42,.14)}
+.saved-line{margin:10px 2px 0; font-size:13.5px; line-height:1.55; color:var(--ink-2)}
+.saved-line b{color:var(--wine)}
+.saved-line span{color:var(--ink-2)}
+
+/* ---------- 2-b. 내 사진에 입혀보기 (오버레이) ---------- */
+.mode-switch{display:grid; grid-template-columns:1fr 1fr; gap:6px; padding:5px; margin:0 0 12px; background:var(--bg-2); border:1px solid var(--line); border-radius:999px}
+.mode-btn{min-height:46px; border:0; border-radius:999px; background:none; font-size:15px; font-weight:700; color:var(--ink-2); padding:0 8px; line-height:1.25}
+.mode-btn[aria-selected="true"]{background:var(--wine); color:#FFF8F4; box-shadow:0 4px 12px rgba(92,30,42,.22)}
+.ov-stage{position:relative; overflow:hidden; width:100%; max-width:520px; margin:0 auto; aspect-ratio:1/1; border-radius:22px; background:#EADDD8; border:1px solid var(--line); box-shadow:var(--shadow); isolation:isolate; touch-action:none; user-select:none; -webkit-user-select:none; cursor:grab}
+.ov-stage.is-dragging{cursor:grabbing}
+.ov-stage.no-photo{cursor:default}
+.ov-photo{position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:50% 30%; pointer-events:none}
+.ov-hair{position:absolute; left:50%; top:50%; width:100%; aspect-ratio:1/1; transform-origin:center center; pointer-events:none; will-change:transform}
+.ov-hair img{display:block; width:100%; height:100%; pointer-events:none; -webkit-user-drag:none}
+.ov-hair .tint{position:absolute; inset:0; mix-blend-mode:color; opacity:0; pointer-events:none}
+.ov-caption{margin:10px 2px 2px; text-align:center; font-size:15.5px; font-weight:700; color:var(--ink); line-height:1.4}
+.ov-caption small{display:block; margin-top:2px; font-weight:500; font-size:12.5px; color:var(--ink-2)}
+.ov-btns{display:flex; gap:8px; flex-wrap:wrap; margin-top:8px}
+.ov-guide{margin:14px 0 10px; padding:11px 13px; border-radius:14px; background:var(--wine-soft); border:1px solid var(--line); font-size:13.5px; line-height:1.6; color:var(--ink)}
+#ovPromptLink{width:100%}
+
+/* ---------- 3. 퍼스널 컬러 ---------- */
+.drape-wrap{display:flex; gap:10px; margin:2px 0 12px}
+.drape{position:relative; flex:1 1 0; min-width:0; border-radius:22px; overflow:hidden; display:flex; align-items:center; justify-content:center; aspect-ratio:4 / 3.45; background:#D9CCC6; box-shadow:inset 0 0 0 1px rgba(44,27,30,.08); transition:background-color .3s ease}
+.drape::before{content:""; position:absolute; inset:0; pointer-events:none; background:radial-gradient(120% 85% at 50% 14%, rgba(255,255,255,.36), rgba(255,255,255,0) 58%), repeating-linear-gradient(104deg, rgba(255,255,255,.10) 0 12px, rgba(0,0,0,.06) 12px 26px), linear-gradient(180deg, rgba(0,0,0,.03), rgba(0,0,0,.18))}
+.drape-tag{position:absolute; left:10px; top:10px; z-index:2; background:rgba(255,252,250,.95); color:var(--ink); font-size:12.5px; font-weight:700; padding:5px 11px; border-radius:999px; line-height:1.35; box-shadow:0 2px 6px rgba(0,0,0,.12)}
+.drape .face{position:relative; z-index:1; width:56%; max-width:240px; aspect-ratio:1/1; border-radius:50%; overflow:hidden; border:4px solid rgba(255,252,250,.9); box-shadow:0 12px 28px rgba(30,14,18,.28); background:#EADDD8}
+.drape-wrap[data-mode="split"] .drape{flex-direction:column; justify-content:flex-start; gap:5px; padding:8px 4px 8px; aspect-ratio:auto}
+.drape-wrap[data-mode="split"] .drape-tag{position:static; font-size:12px; padding:3px 9px; box-shadow:none; max-width:100%; white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+.drape-wrap[data-mode="split"] .face{width:66%; max-width:136px; border-width:3px}
+.drape .face img{width:100%; height:100%; object-fit:cover; object-position:50% 45%; display:block}
+.drape .face img.is-user{object-position:50% 28%}
+.drape-note{margin:0 2px 12px; font-size:13.5px; color:var(--ink-2); line-height:1.55}
+.season-tabs{display:grid; grid-template-columns:repeat(4, 1fr); gap:6px; margin:0 0 10px}
+.season-tab{min-height:52px; padding:4px 2px; border-radius:14px; border:1.5px solid var(--line); background:var(--card); color:var(--ink); display:flex; flex-direction:column; align-items:center; justify-content:center; line-height:1.25; font-size:14.5px; font-weight:700}
+.season-tab small{font-size:11.5px; font-weight:500; color:var(--ink-2)}
+.season-tab[aria-pressed="true"]{background:var(--wine); border-color:var(--wine); color:#FFF8F4}
+.season-tab[aria-pressed="true"] small{color:#F3DADF}
+.swatches{display:flex; gap:8px; margin:0 0 8px}
+.swatch{flex:1 1 0; min-width:0; min-height:88px; padding:7px 4px 5px; border-radius:16px; border:1.5px solid var(--line); background:var(--card); display:flex; flex-direction:column; align-items:center; gap:6px; font-size:12.5px; font-weight:600; color:var(--ink); line-height:1.25; text-align:center}
+.swatch i{width:42px; height:42px; border-radius:50%; border:1px solid rgba(44,27,30,.14); display:block; flex:none}
+.swatch[aria-pressed="true"]{border-color:var(--wine); background:var(--wine-soft); color:var(--wine); box-shadow:0 0 0 1.5px var(--wine) inset}
+.drape-now{margin:0 2px 12px; font-size:13.5px; color:var(--ink-2)}
+.compare-bar{display:flex; flex-wrap:wrap; align-items:center; gap:6px 14px; padding-top:12px; border-top:1px dashed var(--line)}
+.switch{display:inline-flex; align-items:center; gap:9px; min-height:44px; padding:0; border:0; background:none; font-size:15px; font-weight:700; color:var(--ink)}
+.switch-track{width:46px; height:26px; border-radius:999px; background:#D3BFBA; position:relative; transition:background .18s; flex:none}
+.switch-track::after{content:""; position:absolute; top:3px; left:3px; width:20px; height:20px; border-radius:50%; background:#fff; box-shadow:0 1px 3px rgba(0,0,0,.28); transition:transform .18s}
+.switch[aria-pressed="true"] .switch-track{background:var(--wine)}
+.switch[aria-pressed="true"] .switch-track::after{transform:translateX(20px)}
+.compare-season{display:flex; align-items:center; gap:6px; flex-wrap:wrap; font-size:13px; color:var(--ink-2)}
+.mini-chip{min-height:44px; padding:0 13px; border-radius:999px; border:1px solid var(--line); background:var(--card); font-size:13.5px; font-weight:700; color:var(--ink); white-space:nowrap}
+.mini-chip[aria-pressed="true"]{background:var(--wine); border-color:var(--wine); color:#FFF8F4}
+
+/* ---------- 5문항 진단 ---------- */
+.quiz-card{padding:16px 0 6px; border-top:1px solid var(--line)}
+.quiz-card:first-child{border-top:0; padding-top:2px}
+.q-head{display:flex; gap:10px; align-items:flex-start; margin:0 0 10px}
+.q-no{flex:none; width:28px; height:28px; margin-top:2px; border-radius:50%; background:var(--wine); color:#FFF8F4; font-family:var(--serif); font-weight:700; font-size:14px; display:flex; align-items:center; justify-content:center}
+.q-title{margin:0; font-size:16.5px; font-weight:700; line-height:1.45; color:var(--ink)}
+.q-opts{display:grid; gap:8px}
+.opt{display:flex; align-items:center; gap:10px; width:100%; min-height:60px; padding:10px 12px; text-align:left; border-radius:16px; border:1.5px solid var(--line); background:#FFFEFD; color:var(--ink); transition:border-color .15s, background .15s}
+.opt-key{flex:none; width:28px; height:28px; border-radius:9px; background:var(--bg); border:1px solid var(--line); font-weight:800; font-size:13px; display:flex; align-items:center; justify-content:center; color:var(--wine)}
+.opt-txt{flex:1; min-width:0; display:flex; flex-direction:column; line-height:1.38}
+.opt-txt b{font-size:15.5px; font-weight:700}
+.opt-txt small{font-size:13px; color:var(--ink-2)}
+.opt-check{flex:none; width:24px; height:24px; color:var(--wine); opacity:0; transform:scale(.6); transition:opacity .15s, transform .15s}
+.opt-check svg{width:24px; height:24px; display:block}
+.opt[aria-pressed="true"]{border-color:var(--wine); background:var(--wine-soft)}
+.opt[aria-pressed="true"] .opt-check{opacity:1; transform:none}
+.opt[aria-pressed="true"] .opt-key{background:var(--wine); color:#FFF8F4; border-color:var(--wine)}
+.quiz-foot{display:flex; flex-wrap:wrap; align-items:center; gap:8px 12px; margin-top:14px}
+.quiz-progress{font-size:13.5px; color:var(--ink-2); flex:1 1 auto}
+.result{margin-top:16px; border-radius:22px; border:1.5px solid var(--wine); background:linear-gradient(180deg, #FFFCFA, #FBF1F0); padding:18px 16px 16px}
+.res-kicker{display:inline-block; font-size:13px; font-weight:700; color:var(--wine)}
+.res-season{margin:2px 0 0; font-family:var(--serif); font-size:34px; font-weight:700; color:var(--wine); line-height:1.2; letter-spacing:-.01em}
+.res-eng{margin:0; font-size:12.5px; color:var(--ink-2); letter-spacing:.05em}
+.res-line{margin:8px 0 0; font-size:16.5px; font-weight:700; color:var(--ink); line-height:1.5}
+.res-match{margin:10px 0 8px; font-size:14px; color:var(--ink-2)}
+.res-match b{color:var(--wine)}
+.res-kw{display:flex; gap:6px; flex-wrap:wrap; margin:0 0 10px}
+.kw{padding:4px 12px; border-radius:999px; background:var(--wine-soft); color:var(--wine); font-size:13.5px; font-weight:700}
+.res-desc{margin:0 0 6px; font-size:15px; line-height:1.7; color:var(--ink)}
+.res-avoid{margin:0; font-size:14px; line-height:1.65; color:var(--ink-2)}
+.res-avoid b{color:var(--wine)}
+.res-h{margin:18px 0 8px; font-family:var(--serif); font-size:18px; font-weight:700; color:var(--ink)}
+.best-grid{display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:8px}
+.best{display:flex; flex-direction:column; align-items:center; gap:5px; padding:9px 4px; border-radius:14px; background:rgba(255,255,255,.72); border:1px solid var(--line); text-align:center; font-size:13px; font-weight:600; color:var(--ink); line-height:1.3; min-width:0}
+.best i{width:42px; height:42px; border-radius:50%; display:block; border:1px solid rgba(44,27,30,.14); box-shadow:inset 0 0 0 1px rgba(255,255,255,.25)}
+.hair-rec{display:grid; gap:8px}
+.rec-hair{display:flex; align-items:center; gap:10px; width:100%; min-height:54px; padding:6px 14px 6px 8px; border-radius:16px; border:1.5px solid var(--line); background:#FFFEFD; text-align:left; font-size:15.5px; font-weight:700; color:var(--ink)}
+.rec-hair i{width:34px; height:34px; border-radius:50%; flex:none; border:1px solid rgba(44,27,30,.15); display:block}
+.rec-hair span{flex:1; min-width:0}
+.rec-hair small{font-size:13px; font-weight:700; color:var(--wine); white-space:nowrap}
+.rec-styles{display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:8px}
+@media (min-width:480px){ .rec-styles{grid-template-columns:repeat(4, minmax(0,1fr))} }
+.rec-style{padding:0; border:0; background:none; display:flex; flex-direction:column; gap:5px; align-items:center; font-size:12.5px; font-weight:600; color:var(--ink); line-height:1.32; text-align:center; min-width:0}
+.rec-style img{width:100%; aspect-ratio:1/1; object-fit:cover; border-radius:14px; border:1px solid var(--line); display:block; background:#EADDD8}
+.rec-style:active img{transform:scale(.96)}
+.res-actions{display:flex; flex-wrap:wrap; gap:8px; margin-top:16px}
+
+/* ---------- 4. 보관함 ---------- */
+.fav-list{display:flex; flex-direction:column; gap:10px}
+.fav-row{display:flex; align-items:center; gap:10px; padding:8px; border-radius:18px; border:1px solid var(--line); background:#FFFEFD}
+.fav-thumb{width:68px; height:68px; border-radius:14px; object-fit:cover; flex:none; background:#EADDD8}
+.fav-info{flex:1; min-width:0; display:flex; flex-direction:column; gap:3px}
+.fav-name{border:0; background:none; padding:2px 0; text-align:left; font-size:15.5px; font-weight:700; color:var(--ink); line-height:1.35; min-height:32px}
+.fav-name .card-no{font-size:12.5px; margin-right:2px}
+.fav-combo{font-size:13px; color:var(--ink-2); line-height:1.45; display:flex; align-items:center; gap:5px; flex-wrap:wrap}
+.fav-combo i{width:14px; height:14px; border-radius:50%; display:inline-block; border:1px solid rgba(44,27,30,.2); flex:none}
+.fav-acts{display:flex; flex-direction:column; gap:5px; flex:none}
+.mini-btn{min-height:44px; min-width:54px; padding:0 12px; border-radius:12px; border:1px solid var(--wine); background:var(--wine); color:#FFF8F4; font-size:13.5px; font-weight:700}
+.mini-btn.ghost{background:var(--card); color:var(--wine)}
+.res-line-row{display:flex; align-items:center; gap:10px; flex-wrap:wrap; margin:0 0 4px}
+.season-badge{display:inline-flex; align-items:center; min-height:36px; padding:0 16px; border-radius:999px; background:var(--wine); color:#FFF8F4; font-family:var(--serif); font-size:17px; font-weight:700}
+.res-date{font-size:13px; color:var(--ink-2)}
+.res-line2{margin:6px 0 10px; font-size:15px; font-weight:700; color:var(--ink)}
+.salon-card{border-radius:20px; border:1.5px solid var(--wine); background:linear-gradient(180deg, #FFFCFA, #F8ECEC); padding:16px 16px 14px; box-shadow:var(--shadow-sm)}
+.salon-head{display:flex; align-items:baseline; gap:8px; flex-wrap:wrap}
+.salon-brand{font-size:12.5px; font-weight:700; color:var(--wine); letter-spacing:.02em}
+.salon-date{margin-left:auto; font-size:12.5px; color:var(--ink-2)}
+.salon-card h4{margin:2px 0 10px; font-family:var(--serif); font-size:25px; font-weight:700; color:var(--wine); line-height:1.25}
+.salon-dl{margin:0; display:grid; grid-template-columns:74px minmax(0,1fr); gap:8px 10px; font-size:14.5px}
+.salon-dl dt{font-weight:700; color:var(--wine)}
+.salon-dl dd{margin:0; min-width:0; color:var(--ink); line-height:1.55}
+.salon-dl dd ol{margin:0; padding-left:18px}
+.salon-dl dd li{margin:0 0 3px}
+.salon-actions{display:flex; flex-direction:column; gap:8px; margin-top:12px}
+.salon-text-wrap{margin:14px 0 0}
+.salon-text-label{display:block; margin:0 2px 6px; font-size:14px; font-weight:700; color:var(--wine)}
+.salon-text{display:block; width:100%; min-height:168px; padding:12px 14px; border-radius:16px; border:1.5px solid var(--line); background:#FFFEFD; font:inherit; font-size:14.5px; line-height:1.62; color:var(--ink); resize:vertical; white-space:pre-wrap; -webkit-user-select:text; user-select:text}
+.btn.prompt{background:var(--card); color:var(--wine); border:1.5px solid var(--wine)}
+
+/* ---------- 내비게이션 · 토스트 ---------- */
+.tabbar{position:fixed; left:0; right:0; bottom:0; z-index:40; background:rgba(255,252,250,.96); backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px); border-top:1px solid var(--line); padding-bottom:env(safe-area-inset-bottom)}
+.tabbar-in{max-width:760px; margin:0 auto; display:grid; grid-template-columns:repeat(4, 1fr)}
+.tab-btn{position:relative; min-height:var(--nav-h); border:0; background:none; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:3px; padding:6px 2px; font-size:12.5px; font-weight:700; color:var(--ink-2); line-height:1.2}
+.tab-btn svg{width:23px; height:23px}
+.tab-btn.on{color:var(--wine)}
+.tab-btn.on::before{content:""; position:absolute; top:0; left:26%; right:26%; height:3px; border-radius:0 0 4px 4px; background:var(--wine)}
+.tab-badge{position:absolute; top:6px; left:calc(50% + 8px); min-width:18px; height:18px; padding:0 5px; border-radius:999px; background:var(--wine); color:#FFF8F4; font-size:11px; font-weight:700; display:flex; align-items:center; justify-content:center; line-height:1}
+.toast{position:fixed; left:50%; bottom:calc(var(--nav-h) + env(safe-area-inset-bottom) + 16px); transform:translateX(-50%); z-index:80; max-width:min(88vw, 440px); background:#2C1B1E; color:#FFF8F4; padding:11px 18px; border-radius:16px; font-size:14.5px; line-height:1.45; text-align:center; box-shadow:0 10px 28px rgba(0,0,0,.25); animation:pop .2s ease; pointer-events:none}
+@keyframes pop{from{opacity:0; transform:translate(-50%, 8px)} to{opacity:1; transform:translate(-50%, 0)}}
+
+/* ---------- 넓은 화면 ---------- */
+@media (min-width:700px){
+  .grid{grid-template-columns:repeat(4, minmax(0,1fr)); gap:16px}
+  .filters{flex-direction:row; align-items:center; flex-wrap:wrap}
+  .fav-filter{align-self:auto}
+  .card-name{font-size:15.5px}
+  .best-grid{grid-template-columns:repeat(6, minmax(0,1fr))}
+  .hair-rec{grid-template-columns:repeat(3, minmax(0,1fr))}
+  .salon-actions{flex-direction:row}
+  .salon-actions .btn{flex:1 1 0}
+  .sheet-back{align-items:center; padding:24px}
+  .sheet{border-radius:26px; max-height:88vh}
+  .sheet-actions{flex-direction:row}
+  .sheet-actions .btn{flex:1 1 0}
+  .board{gap:14px}
+  .slider-row{grid-template-columns:96px minmax(0,1fr) 80px}
+  .drape-wrap{gap:14px}
+}
+@media (max-width:370px){
+  .slider-row{grid-template-columns:68px minmax(0,1fr) 60px}
+  .snd-btn{padding:0 11px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation-duration:.01ms !important; transition-duration:.01ms !important; scroll-behavior:auto !important}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="top-in">
+    <div class="brand">
+      <h1 class="brand-title">헤어 &amp; 퍼스널 컬러 스튜디오</h1>
+      <p class="brand-sub">16가지 헤어스타일 · 내 사진으로 미리 보기 · 퍼스널 컬러 진단</p>
+    </div>
+    <div class="sound">
+      <button type="button" class="snd-btn" id="bgmToggle" aria-pressed="false" aria-label="배경 음악">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V6l10-2v12"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="16" r="2.5"/></svg>
+        <span id="bgmLabel" class="snd-label">음악 켜기</span><span class="snd-mini" aria-hidden="true"><span class="when-off">음악</span><span class="when-on">끄기</span></span>
+      </button>
+      <label class="vol">
+        <input type="range" id="volRange" min="0" max="100" step="5" value="45" aria-label="음악 크기">
+        <span id="volOut">45%</span>
+      </label>
+    </div>
+  </div>
+</header>
+
+<main class="main">
+
+  <!-- ① 스타일 16선 -->
+  <section id="tab-catalog" class="tab" role="tabpanel" aria-label="스타일 16선">
+    <figure class="hero">
+      <img class="hero-img" src="assets/hero-cover.png" alt="은은한 핑크빛 배경 위 우아한 웨이브 헤어스타일의 여성 상반신" width="1344" height="756">
+      <figcaption class="hero-cap">오늘의 거울 앞에서, 16가지 헤어스타일과 퍼스널 컬러를 미리 만나 보세요.<small>내 사진을 불러오면 스타일을 머리 위에 바로 얹어 볼 수 있어요.</small></figcaption>
+    </figure>
+    <div class="intro">
+      <h2 class="sec-title">스타일 16선<span class="tick">.</span></h2>
+      <p class="sec-text">한 사람에게 16가지 헤어스타일을 입혀 본 카탈로그예요. 사진을 눌러 자세히 보고, 하트로 찜해 두면 ‘내 사진 테스트’와 ‘보관함’에서 바로 꺼내 쓸 수 있어요.</p>
+    </div>
+    <div class="filters">
+      <div class="chips" id="faceChips" role="group" aria-label="얼굴형으로 거르기"></div>
+      <button type="button" class="chip fav-filter" id="favOnlyBtn" aria-pressed="false">♥ 찜한 것만</button>
+    </div>
+    <p class="count" id="catalogCount"></p>
+    <div class="grid" id="catalogGrid"></div>
+    <p class="empty-note panel" id="catalogEmpty" hidden>조건에 맞는 스타일이 없어요. 다른 얼굴형을 눌러 보거나 ‘찜한 것만’을 꺼 보세요.</p>
+  </section>
+
+  <!-- ② 내 사진 테스트 -->
+  <section id="tab-studio" class="tab" role="tabpanel" aria-label="내 사진 테스트" hidden>
+    <div class="panel">
+      <h2 class="sec-title">거울 앞<span class="tick">.</span></h2>
+      <p class="sec-text">내 사진을 불러오면 16가지 스타일을 머리 위에 바로 입혀 보거나, 오른쪽에 나란히 놓고 비교할 수 있어요. 사진은 <b>이 기기 안에서만</b> 쓰이고, 서버로 보내거나 어디에도 저장하지 않아요.</p>
+      <div class="upload-row">
+        <input type="file" id="photoInput" accept="image/*" class="vh" aria-label="내 사진 불러오기">
+        <label class="btn primary" for="photoInput">내 사진 불러오기</label>
+        <button type="button" class="btn ghost sm" id="photoClear" hidden>사진 지우기</button>
+      </div>
+      <p class="privacy">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>
+        사진은 앱을 닫으면 사라져요 · 저장되지 않음
+      </p>
+    </div>
+
+    <div class="mode-switch" role="tablist" aria-label="내 사진 테스트 방식">
+      <button type="button" class="mode-btn" id="modeOverlayBtn" data-mode="overlay" role="tab" aria-selected="true">내 사진에 입혀보기</button>
+      <button type="button" class="mode-btn" id="modeCompareBtn" data-mode="compare" role="tab" aria-selected="false">나란히 비교</button>
+    </div>
+
+    <!-- A. 내 사진에 입혀보기 (오버레이) -->
+    <div id="overlayPane">
+      <div class="ov-stage no-photo" id="ovStage" aria-label="내 사진 위에 헤어스타일 얹어 보기">
+        <img class="ov-photo" id="ovPhoto" alt="내 사진" hidden>
+        <div class="stage-empty" id="ovEmpty">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><path d="M4 8.5h3l1.6-2.5h6.8L17 8.5h3a1 1 0 0 1 1 1V18a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9.5a1 1 0 0 1 1-1z"/><circle cx="12" cy="13.5" r="3.6"/></svg>
+          <span>사진을 불러오면<br>여기에 헤어스타일이 얹혀요</span>
+        </div>
+        <div class="ov-hair" id="ovHair" hidden>
+          <img id="ovStyle" src="assets/hair-01.webp" alt="" width="376" height="376" draggable="false">
+          <div class="tint" id="ovTint" hidden></div>
+        </div>
+      </div>
+      <p class="ov-caption" id="ovCaption">No.01 프렌치 보브<small>손가락으로 끌어 위치를 맞춰 보세요</small></p>
+    </div>
+
+    <!-- B. 나란히 비교 -->
+    <div id="comparePane" hidden>
+    <div class="board" id="board">
+      <div class="pane">
+        <div class="stage" id="myStage">
+          <img id="myPhoto" alt="내 사진" hidden>
+          <div class="stage-empty" id="myStageEmpty">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><path d="M4 8.5h3l1.6-2.5h6.8L17 8.5h3a1 1 0 0 1 1 1V18a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9.5a1 1 0 0 1 1-1z"/><circle cx="12" cy="13.5" r="3.6"/></svg>
+            <span>사진을 불러오면<br>여기에 보여요</span>
+          </div>
+          <div class="tint" id="myTint" hidden></div>
+        </div>
+        <p class="pane-label">내 사진<small>크기·위치·색감 조절</small></p>
+      </div>
+      <div class="pane">
+        <div class="stage">
+          <img id="stylePhoto" src="assets/style-01.jpg" alt="프렌치 보브 스타일" width="376" height="376">
+          <div class="tint" id="styleTint" hidden></div>
+        </div>
+        <p class="pane-label" id="styleCaption">No.01 프렌치 보브<small>선택한 스타일</small></p>
+      </div>
+    </div>
+    </div>
+
+    <div class="strip-wrap">
+      <div class="strip" id="strip" role="group" aria-label="스타일 16종 선택"></div>
+    </div>
+
+    <div class="panel" id="ovAdjust">
+      <h3 class="grp-title">머리 위치·크기 맞추기 <span class="grp-hint">얹은 스타일만 움직여요</span></h3>
+      <p class="grp-text">사진 위에서 손가락으로 끌어 옮기거나 아래 슬라이더로 다듬어 보세요. 사진을 불러오면 켜집니다.</p>
+      <label class="slider-row">
+        <span class="slider-label">크기</span>
+        <input type="range" id="ovSize" min="50" max="200" step="5" value="100" disabled aria-label="스타일 크기">
+        <output class="slider-val" id="ovSizeOut">100%</output>
+      </label>
+      <label class="slider-row">
+        <span class="slider-label">좌우 이동</span>
+        <input type="range" id="ovX" min="-50" max="50" step="1" value="0" disabled aria-label="스타일 좌우 이동">
+        <output class="slider-val" id="ovXOut">가운데</output>
+      </label>
+      <label class="slider-row">
+        <span class="slider-label">위아래</span>
+        <input type="range" id="ovY" min="-50" max="50" step="1" value="0" disabled aria-label="스타일 위아래 이동">
+        <output class="slider-val" id="ovYOut">가운데</output>
+      </label>
+      <label class="slider-row">
+        <span class="slider-label">회전</span>
+        <input type="range" id="ovRot" min="-25" max="25" step="1" value="0" disabled aria-label="스타일 회전">
+        <output class="slider-val" id="ovRotOut">0°</output>
+      </label>
+      <label class="slider-row">
+        <span class="slider-label">투명도</span>
+        <input type="range" id="ovOpacity" min="30" max="100" step="5" value="85" disabled aria-label="스타일 투명도">
+        <output class="slider-val" id="ovOpacityOut">85%</output>
+      </label>
+      <div class="ov-btns">
+        <button type="button" class="btn ghost sm" id="ovFlip" aria-pressed="false" disabled>좌우 반전</button>
+        <button type="button" class="btn ghost sm" id="ovReset" disabled>초기화</button>
+      </div>
+      <p class="ov-guide">가볍게 위치를 맞춰 보는 오버레이 미리보기예요. AI로 내 얼굴까지 감쪽같이 합성한 사진은 앤셔리 채팅에 사진+스타일 번호를 올려 주세요!</p>
+      <a class="btn prompt sm" id="ovPromptLink" href="prompt:헤어 &amp; 퍼스널 컬러 스튜디오에서 고른 헤어스타일을 내 사진에 AI로 감쪽같이 합성해 줘. 사진과 스타일 번호는 내가 채팅에 올릴게.">앤셔리에게 AI 합성 부탁하기</a>
+    </div>
+
+    <div class="panel" id="compareAdjust">
+      <h3 class="grp-title">얼굴 크기 맞추기 <span class="grp-hint">내 사진만 움직여요</span></h3>
+      <p class="grp-text">모델 사진의 얼굴 크기와 비슷하게 맞춰 보세요. 사진을 불러오면 슬라이더가 켜집니다.</p>
+      <label class="slider-row">
+        <span class="slider-label">얼굴 크기</span>
+        <input type="range" id="zoomRange" min="100" max="260" step="5" value="100" disabled aria-label="얼굴 크기 확대">
+        <output class="slider-val" id="zoomOut">100%</output>
+      </label>
+      <label class="slider-row">
+        <span class="slider-label">좌우 이동</span>
+        <input type="range" id="txRange" min="-50" max="50" step="1" value="0" disabled aria-label="좌우 이동">
+        <output class="slider-val" id="txOut">가운데</output>
+      </label>
+      <label class="slider-row">
+        <span class="slider-label">상하 이동</span>
+        <input type="range" id="tyRange" min="-50" max="50" step="1" value="0" disabled aria-label="상하 이동">
+        <output class="slider-val" id="tyOut">가운데</output>
+      </label>
+      <button type="button" class="btn ghost sm" id="adjustReset" disabled style="margin-top:6px">처음 위치로</button>
+    </div>
+
+    <div class="panel">
+      <h3 class="grp-title">염색 색감 미리보기</h3>
+      <p class="grp-text">머리 색을 바꿨을 때의 분위기를 부드러운 색조로 얹어 보는 미리보기예요. 실제 염색 결과와는 조금 다를 수 있어요.</p>
+      <div class="tint-row" id="tintRow" role="group" aria-label="염색 색감 선택"></div>
+      <label class="slider-row">
+        <span class="slider-label">색감 진하기</span>
+        <input type="range" id="tintOpacity" min="0" max="100" step="5" value="45" disabled aria-label="색감 진하기">
+        <output class="slider-val" id="tintOpacityOut">45%</output>
+      </label>
+    </div>
+
+    <div class="panel">
+      <h3 class="grp-title">이 조합 저장하기</h3>
+      <p class="grp-text">마음에 드는 스타일과 색감을 메모와 함께 ‘내 보관함’에 담아 두세요.</p>
+      <div class="field">
+        <input type="text" class="text-input" id="comboMemo" maxlength="60" placeholder="메모 (예: 미용실 가져가기)" aria-label="조합 메모">
+        <button type="button" class="btn primary" id="comboSave">이 조합 찜 목록에 저장</button>
+      </div>
+      <p class="saved-line" id="comboLine" hidden></p>
+    </div>
+  </section>
+
+  <!-- ③ 퍼스널 컬러 -->
+  <section id="tab-color" class="tab" role="tabpanel" aria-label="퍼스널 컬러" hidden>
+    <div class="panel">
+      <h2 class="sec-title">드레이프 컬러 비교<span class="tick">.</span></h2>
+      <p class="sec-text">얼굴을 가운데 두고 색 천(드레이프)을 둘러 보세요. 얼굴이 환해 보이고 잡티가 덜 보이는 색이 바로 나에게 잘 맞는 색이에요.</p>
+      <div class="drape-wrap" id="drapeWrap" data-mode="single">
+        <div class="drape" id="drapeA">
+          <span class="drape-tag" id="drapeTagA">봄 웜 · 피치 코랄</span>
+          <div class="face"><img id="faceA" src="assets/style-01.jpg" alt="드레이프 비교 얼굴"></div>
+        </div>
+        <div class="drape" id="drapeB" hidden>
+          <span class="drape-tag" id="drapeTagB">여름 쿨 · 라벤더</span>
+          <div class="face"><img id="faceB" src="assets/style-01.jpg" alt="비교할 얼굴"></div>
+        </div>
+      </div>
+      <p class="drape-note" id="drapeNote">샘플 모델로 비교하고 있어요. ‘내 사진 테스트’에서 사진을 불러오면 내 얼굴로 바뀌어요.</p>
+      <div class="season-tabs" id="seasonTabs" role="group" aria-label="계절 톤 선택"></div>
+      <div class="swatches" id="drapeSwatches" role="group" aria-label="드레이프 색 선택"></div>
+      <p class="drape-now" id="drapeNow"></p>
+      <div class="compare-bar">
+        <button type="button" class="switch" id="compareToggle" aria-pressed="false">
+          <span class="switch-track" aria-hidden="true"></span>두 계절 나란히 비교
+        </button>
+        <div class="compare-season" id="compareSeasonWrap" hidden>
+          <span>오른쪽 계절</span>
+          <span id="compareSeasonChips" style="display:flex; gap:6px; flex-wrap:wrap"></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="panel" id="quizPanel">
+      <h2 class="sec-title" style="font-size:clamp(22px, 5vw, 29px)">5문항 간단 자가진단<span class="tick">.</span></h2>
+      <p class="sec-text">거울 앞에서 답하기 쉬운 다섯 가지만 골라 주세요. 결과로 계절 톤과 어울리는 색·헤어스타일을 알려 드려요.</p>
+      <div id="quizList"></div>
+      <div class="quiz-foot">
+        <span class="quiz-progress" id="quizProgress">0 / 5 문항 선택</span>
+        <button type="button" class="btn primary" id="quizSubmit" disabled>진단 결과 보기</button>
+      </div>
+      <div class="result" id="quizResult" hidden></div>
+    </div>
+  </section>
+
+  <!-- ④ 내 보관함 -->
+  <section id="tab-saved" class="tab" role="tabpanel" aria-label="내 보관함" hidden>
+    <div class="panel">
+      <h2 class="sec-title">내 보관함<span class="tick">.</span></h2>
+      <p class="sec-text">찜한 스타일과 최근 퍼스널 컬러 진단 결과를 모아 두었어요. 미용실에 가서 보여줄 요약 카드도 여기서 만들 수 있어요.</p>
+    </div>
+    <div class="panel">
+      <h3 class="grp-title">찜한 스타일 <span class="grp-hint" id="favCount"></span></h3>
+      <div class="fav-list" id="favList"></div>
+    </div>
+    <div class="panel">
+      <h3 class="grp-title">최근 퍼스널 컬러 진단</h3>
+      <div id="savedResult"></div>
+    </div>
+    <div class="panel">
+      <h3 class="grp-title">미용실에 보여줄 요약 카드</h3>
+      <p class="grp-text">미용실에서 원장님께 이 카드만 보여 주세요. 아래 글을 길게 눌러 복사한 뒤 카카오톡으로 보내도 좋아요.</p>
+      <div class="salon-card" id="salonCard"></div>
+      <div class="salon-text-wrap">
+        <label class="salon-text-label" for="salonText">미용실에서 보여줄 글 — 길게 눌러 복사하세요</label>
+        <textarea class="salon-text" id="salonText" readonly rows="8" aria-label="살롱 요약 글"></textarea>
+      </div>
+      <div class="salon-actions">
+        <button type="button" class="btn primary" id="copyCard">요약 글 복사</button>
+        <a class="btn prompt" id="promptLink" href="prompt:헤어 &amp; 퍼스널 컬러 스튜디오에서 찜한 스타일과 퍼스널 컬러 결과를 보고 나한테 더 잘 어울리는 스타일 추천해 줘">앤셔리에게 스타일 상담하기</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<nav class="tabbar" aria-label="주요 화면">
+  <div class="tabbar-in">
+    <button type="button" class="tab-btn on" data-tab="catalog" aria-selected="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1.6"/><rect x="13" y="4" width="7" height="7" rx="1.6"/><rect x="4" y="13" width="7" height="7" rx="1.6"/><rect x="13" y="13" width="7" height="7" rx="1.6"/></svg>
+      <span>스타일 16선</span>
+    </button>
+    <button type="button" class="tab-btn" data-tab="studio" aria-selected="false">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M4 8.5h3l1.6-2.5h6.8L17 8.5h3a1 1 0 0 1 1 1V18a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9.5a1 1 0 0 1 1-1z"/><circle cx="12" cy="13.5" r="3.6"/></svg>
+      <span>내 사진 테스트</span>
+    </button>
+    <button type="button" class="tab-btn" data-tab="color" aria-selected="false">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5a8.5 8.5 0 1 0 0 17c1.2 0 2-.8 2-1.8 0-.7-.4-1.2-.4-1.8 0-.8.7-1.4 1.6-1.4h1.9a4 4 0 0 0 4-4c0-4.4-4.1-8-9.1-8z"/><circle cx="7.8" cy="12" r="1" fill="currentColor" stroke="none"/><circle cx="10.2" cy="8.4" r="1" fill="currentColor" stroke="none"/><circle cx="14.2" cy="7.8" r="1" fill="currentColor" stroke="none"/><circle cx="17" cy="10.6" r="1" fill="currentColor" stroke="none"/></svg>
+      <span>퍼스널 컬러</span>
+    </button>
+    <button type="button" class="tab-btn" data-tab="saved" aria-selected="false">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M12 20.2 5.6 14.2C2.9 11.8 2.4 9 3.7 6.9 4.9 4.9 7.5 4.3 9.6 5.6c.9.6 1.7 1.4 2.4 2.4.7-1 1.5-1.8 2.4-2.4 2.1-1.3 4.7-.7 5.9 1.3 1.3 2.1.8 4.9-1.9 7.3L12 20.2z"/></svg>
+      <span>내 보관함</span>
+      <span class="tab-badge" id="favBadge" hidden>0</span>
+    </button>
+  </div>
+</nav>
+
+<!-- 상세 시트 -->
+<div class="sheet-back" id="sheetBack" hidden>
+  <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetName">
+    <div class="sheet-top">
+      <div class="sheet-head">
+        <span class="sheet-no" id="sheetNo">No.01</span>
+        <h2 class="sheet-name" id="sheetName">프렌치 보브</h2>
+        <p class="sheet-en" id="sheetEn">French Bob</p>
+      </div>
+      <button type="button" class="icon-btn" id="sheetClose" aria-label="닫기">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+    <img class="sheet-img" id="sheetImg" alt="" width="376" height="376">
+    <p class="sheet-tag" id="sheetTag"></p>
+    <p class="sheet-desc" id="sheetDesc"></p>
+    <div class="info-box">
+      <dl class="info-row"><dt>어울리는 얼굴형</dt><dd><span id="sheetFaces"></span><span class="info-sub" id="sheetFaceNote"></span></dd></dl>
+      <dl class="info-row"><dt>분위기</dt><dd id="sheetMood"></dd></dl>
+      <dl class="info-row"><dt>추천 연령대</dt><dd id="sheetAge"></dd></dl>
+      <dl class="info-row"><dt>손질 난이도</dt><dd><span id="sheetCare"></span><span class="info-sub" id="sheetCareNote"></span></dd></dl>
+    </div>
+    <h4 class="sheet-h4">추천 헤어 컬러</h4>
+    <div class="color-chips" id="sheetColors" style="margin-bottom:14px"></div>
+    <div class="say-box"><b>미용실에서 이렇게 말해 보세요</b><p id="sheetSay"></p></div>
+    <div class="sheet-actions">
+      <button type="button" class="btn primary" id="sheetCompareBtn">내 사진과 비교하기</button>
+      <button type="button" class="btn ghost" id="sheetFavBtn" aria-pressed="false">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M12 20.2 5.6 14.2C2.9 11.8 2.4 9 3.7 6.9 4.9 4.9 7.5 4.3 9.6 5.6c.9.6 1.7 1.4 2.4 2.4.7-1 1.5-1.8 2.4-2.4 2.1-1.3 4.7-.7 5.9 1.3 1.3 2.1.8 4.9-1.9 7.3L12 20.2z"/></svg>
+        <span class="btn-txt">찜하기</span>
+      </button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+<audio id="bgm" src="assets/bgm.mp3" loop preload="metadata"></audio>
+
+<script>
+(function () {
+  'use strict';
+
+  var $ = function (id) { return document.getElementById(id); };
+
+  /* ================================================================
+     1. 자료
+  ================================================================ */
+  var HAIR = [
+    { key: 'none', name: '염색 없음', hex: '' },
+    { key: 'black', name: '내추럴 블랙', hex: '#1F1B1D' },
+    { key: 'choco', name: '다크 초코', hex: '#3B241F' },
+    { key: 'ash', name: '애쉬 브라운', hex: '#7C6B60' },
+    { key: 'burgundy', name: '체리 버건디', hex: '#691A2C' },
+    { key: 'beige', name: '밀크티 베이지', hex: '#B99A82' },
+    { key: 'copper', name: '카퍼 오렌지', hex: '#B4552A' }
+  ];
+  var HAIR_BY = {};
+  HAIR.forEach(function (h) { HAIR_BY[h.key] = h; });
+
+  var FACE_SHAPES = ['둥근형', '계란형', '긴 얼굴형', '각진형', '마름형'];
+  var CARE_LABEL = { 1: '아주 쉬움', 2: '쉬움', 3: '보통', 4: '손이 조금 감', 5: '샵 스타일링' };
+
+  var STYLES = [
+    {
+      id: 1, name: '프렌치 보브', en: 'French Bob', tag: '턱선을 감싸는 둥근 단발',
+      desc: '턱선 길이에서 살짝 안쪽으로 둥글게 말리는 보브에, 이마가 비치는 시스루 앞머리를 더한 스타일이에요. 목선이 드러나 얼굴이 작아 보이고, 나이 들어도 세련돼 보이는 단발의 기본형입니다.',
+      faces: ['둥근형', '계란형', '각진형'], faceNote: '둥근 턱선은 안으로 감아 주고, 각진 턱은 부드럽게 가려 줘요.',
+      mood: '파리지앵 시크 · 단정한 우아함', age: '20~70대 — 단발이 처음이거나 오랜만인 분께',
+      care: 2, careNote: '아침에 둥근 브러시로 안쪽만 3분쯤 말리면 돼요. 한 달 반마다 커트.',
+      colors: ['choco', 'burgundy', 'ash'], say: '턱선에 닿는 둥근 보브, 앞머리는 눈썹 위로 얇게 시스루로 부탁해요.'
+    },
+    {
+      id: 2, name: '1960년대 기하학 보브', en: '1960s Geometric Bob', tag: '일자 앞머리와 칼 같은 턱선',
+      desc: '정수리는 매끈하게 붙이고, 앞머리와 옆선을 일직선으로 떨어뜨린 60년대 모드 스타일이에요. 선이 또렷해 개성 있고 세련된 인상을 만들어 줍니다.',
+      faces: ['계란형', '긴 얼굴형'], faceNote: '얼굴 위아래가 길어 보이는 분께 일자 앞머리가 균형을 잡아 줘요.',
+      mood: '레트로 모던 · 아트한 개성', age: '20~50대 — 또렷한 인상을 연출하고 싶을 때',
+      care: 3, careNote: '머리결이 곧아야 예뻐서 아침 다리미질이나 고데기가 필요해요.',
+      colors: ['black', 'burgundy', 'ash'], say: '앞머리는 눈썹 위로 일자로, 옆선은 턱 아래까지 일직선으로 잘라 주세요.'
+    },
+    {
+      id: 3, name: '미디엄 C컬', en: 'Medium C-Curl', tag: '어깨 아래로 잔잔히 감기는 중단발',
+      desc: '어깨 아래 기장에 끝만 C자로 안쪽으로 말아 주는 중단발이에요. 어떤 옷에나 어울리고, 각진 얼굴도 부드러워 보이게 해 주는 가장 안전한 스타일입니다.',
+      faces: ['둥근형', '각진형', '긴 얼굴형', '마름형'], faceNote: '거의 모든 얼굴형에 어울려요. 특히 각진 턱과 긴 얼굴을 부드럽게 감싸 줍니다.',
+      mood: '단정 · 친근 · 우아', age: '30~70대 — 수업·면접·모임 어디에나 좋아요',
+      care: 2, careNote: '드라이한 뒤 양 끝만 둥글게 감아 주면 끝나요.',
+      colors: ['choco', 'beige', 'burgundy'], say: '어깨 아래 중단발에, 끝만 C자로 들어오게 볼륨을 살려 주세요.'
+    },
+    {
+      id: 4, name: '1940년대 빅토리 롤', en: '1940s Victory Rolls', tag: '양쪽으로 말아 올린 할리우드 컬',
+      desc: '이마 양옆을 큰 롤로 말아 올리고 옆머리를 물결로 말아 내리는 1940년대 스타일이에요. 무대와 사진에서 특히 빛나는 화려한 빈티지 연출입니다.',
+      faces: ['계란형', '긴 얼굴형'], faceNote: '위로 올린 롤이 얼굴이 길어 보이는 분께 시원한 인상을 줘요.',
+      mood: '빈티지 할리우드 · 화려', age: '20~50대 — 발표·공연·사진 촬영에',
+      care: 5, careNote: '롤을 말아 고정하는 손이 많이 가서, 샵에서 한 번 배워 두면 좋아요.',
+      colors: ['burgundy', 'black', 'copper'], say: '양옆 앞머리를 크게 말아 올리는 빅토리 롤, 옆머리는 물결로 부탁해요.'
+    },
+    {
+      id: 5, name: '1970년대 샤기 레이어', en: '1970s Shag', tag: '자유로운 층과 얇은 앞머리',
+      desc: '어깨 길이에 길고 짧은 층을 넣어 바람에 흩날리듯 자연스럽게 만든 스타일이에요. 머리숱이 적거나 힘없이 눌리는 머리에 볼륨을 줍니다.',
+      faces: ['둥근형', '각진형', '마름형'], faceNote: '옆으로 떨어지는 층이 볼을 살짝 가려 둥근 얼굴과 각진 얼굴을 부드럽게 해요.',
+      mood: '자유분방 · 자연스러움', age: '20~60대 — 볼륨이 아쉬운 분께',
+      care: 3, careNote: '에센스나 소금 스프레이를 살짝 뿌려 구겨 말리면 살아나요.',
+      colors: ['ash', 'beige', 'choco'], say: '어깨 길이에 층을 넣어 흩날리게, 앞머리는 얇고 자연스럽게 부탁해요.'
+    },
+    {
+      id: 6, name: '1980년대 페더 레이어', en: '1980s Feathered Layers', tag: '깃털처럼 바깥으로 말린 층',
+      desc: '층마다 끝을 살짝 바깥으로 말아 깃털처럼 펼친 80년대 대표 스타일이에요. 얼굴 주위에 풍성한 볼륨이 생겨 활기차고 화려해 보입니다.',
+      faces: ['둥근형', '마름형', '긴 얼굴형'], faceNote: '옆으로 퍼지는 볼륨이 얼굴 폭을 살려 둥근 얼굴엔 탄력을, 마른 얼굴엔 풍성함을 줘요.',
+      mood: '활기 · 화려 · 자신감', age: '30~60대 — 특별한 날, 발표할 때',
+      care: 4, careNote: '층 끝을 바깥으로 말아 주는 드라이가 손을 타서 15분쯤 걸려요.',
+      colors: ['beige', 'copper', 'ash'], say: '어깨 아래 기장에 층을 넣고, 끝을 바깥으로 깃털처럼 말아 주세요.'
+    },
+    {
+      id: 7, name: '클래식 로우 시뇽', en: 'Classic Low Chignon', tag: '목덜미에 낮게 모은 우아한 올림머리',
+      desc: '목덜미 아래로 머리를 낮게 모아 잔잔히 틀어 올린 스타일이에요. 하객·연회·행사 같은 격식 자리에 단정하고 우아한 인상을 줍니다.',
+      faces: ['계란형', '둥근형', '긴 얼굴형', '각진형'], faceNote: '이마와 목선이 정갈하게 드러나 거의 모든 얼굴형에 어울려요.',
+      mood: '우아 · 격식 · 단아함', age: '30~70대 — 결혼식 하객, 행사, 연회',
+      care: 4, careNote: '스스로 묶기보다 샵에서 배워 두거나, 꽂이·집게핀으로 고정해야 유지돼요.',
+      colors: ['black', 'choco', 'burgundy'], say: '목덜미 아래에 낮게 모아 잔잔히 꼬아 올려 주세요. 너무 꽉 당기지 않게요.'
+    },
+    {
+      id: 8, name: '한국 전통 쪽진머리', en: 'Korean Jjokjinmeori', tag: '가운데 가르마에 정갈한 전통 올림',
+      desc: '머리를 가운데로 갈라 한 갈래로 땋아 목덜미에 낮게 올린 한국 전통 스타일이에요. 한복과 잘 어울리고, 단아하고 기품 있는 인상을 줍니다.',
+      faces: ['계란형', '긴 얼굴형'], faceNote: '이마를 시원하게 드러내 이목구비가 또렷한 분께 잘 어울려요.',
+      mood: '단아 · 전통 · 기품', age: '30~70대 — 한복, 명절, 전통 행사',
+      care: 4, careNote: '땋은 자리에 비녀나 끈으로 고정해요. 풀 때는 에센스를 듬뿍 발라 부드럽게.',
+      colors: ['black', 'choco'], say: '가운데 가르마로 갈라, 한 갈래 땋아 목덜미에 낮게 올려 주세요.'
+    },
+    {
+      id: 9, name: '일본식 히메컷', en: 'Hime Cut', tag: '일자 앞머리와 옆머리 일자 단발',
+      desc: '일자 앞머리와 뺨 옆 일직선으로 자른 옆머리, 길게 떨어지는 생머리를 겹친 스타일이에요. 인형처럼 동양적인 청순함이 있습니다.',
+      faces: ['둥근형', '계란형'], faceNote: '옆머리가 뺨을 슬림하게 정리해 둥근 얼굴을 갸름하게 보여 줘요.',
+      mood: '청순 · 동양적 · 인형 같은', age: '10~30대 — 곧은 생머리가 곧을수록 예뻐요',
+      care: 2, careNote: '앞머리와 옆은 자주 다듬어야 하고, 생머리는 에센스로 매끈하게.',
+      colors: ['black', 'ash', 'choco'], say: '앞머리는 일자로, 옆머리는 뺨 옆에서 일직선으로 잘라 주세요.'
+    },
+    {
+      id: 10, name: '깁슨 터크', en: 'Gibson Tuck', tag: '말아 넣은 낮은 클래식 턱',
+      desc: '1940년대의 롤을 목덜미로 감아 넣어 만드는 낮은 올림머리예요. 장식 없이도 단아하고, 머리가 길지 않아도 할 수 있답니다.',
+      faces: ['둥근형', '각진형', '계란형'], faceNote: '뒤통수가 부드러운 곡선을 만들어 얼굴선도 둥글고 단정해 보여요.',
+      mood: '클래식 · 단아 · 빈티지', age: '30~70대 — 동창회·모임·격식 자리',
+      care: 4, careNote: '머리끈에 한 바퀴 감아 넣는 방식이라 손이 조금 익어야 해요.',
+      colors: ['choco', 'burgundy', 'black'], say: '목덜미에서 한 바퀴 말아 넣는 깁슨 터크로, 윗머리 볼륨은 살짝만 주세요.'
+    },
+    {
+      id: 11, name: '1960년대 볼륨 하프업', en: '1960s Volume Half-up', tag: '윗머리 볼륨에 바깥으로 말린 끝',
+      desc: '윗머리를 뒤로 넘겨 빵빵하게 올리고, 어깨 아래 끝은 바깥으로 말아 펴는 60년대 격식 스타일이에요. 연회와 행사에서 우아한 인상을 줍니다.',
+      faces: ['긴 얼굴형', '각진형', '계란형'], faceNote: '윗머리 볼륨이 얼굴 위쪽에 시선을 모아 긴 얼굴의 균형을 맞춰 줘요.',
+      mood: '격식 · 우아 · 60년대 클래식', age: '30~70대 — 결혼식·파티·연회',
+      care: 4, careNote: '윗머리를 뒤로 말아 집어 올리고, 끝은 바깥으로 말아야 해요.',
+      colors: ['choco', 'ash', 'beige'], say: '윗머리는 뒤로 넘겨 볼륨 있게, 끝은 바깥으로 말아 펴 주세요.'
+    },
+    {
+      id: 12, name: '보헤미안 크라운 브레이드', en: 'Bohemian Crown Braid', tag: '왕관처럼 땋은 로맨틱 웨이브',
+      desc: '양쪽에서 땋아 올린 머리가 왕관을 이루고, 나머지는 길게 물결 웨이브로 떨어지는 스타일이에요. 여행이나 야외 모임에서 로맨틱한 분위기를 냅니다.',
+      faces: ['둥근형', '계란형', '긴 얼굴형'], faceNote: '머리 양옆을 걷어 낸 왕관이 얼굴에 시선을 집중시켜 입체감을 줘요.',
+      mood: '로맨틱 · 보헤미안 · 자연', age: '20~50대 — 나들이, 촬영, 축제',
+      care: 5, careNote: '양쪽 땋기를 합치는 데 시간이 걸려 15분 이상 필요해요.',
+      colors: ['copper', 'beige', 'burgundy'], say: '양쪽에서 땋아 왕관처럼 올리고, 아래는 굵은 물결 웨이브로 부탁해요.'
+    },
+    {
+      id: 13, name: '텍스처드 픽시', en: 'Textured Pixie', tag: '결이 살아 있는 짧고 산뜻한 픽시',
+      desc: '머리결을 살려 짧게 다듬은 픽시예요. 이목구비가 또렷해 보이고, 머리 감고 말리는 시간이 가장 짧아 활동적인 분께 좋습니다.',
+      faces: ['계란형', '마름형', '긴 얼굴형'], faceNote: '얼굴 전체가 드러나 이목구비가 또렷하고 갸름한 분께 잘 어울려요.',
+      mood: '세련 · 산뜻 · 활동적', age: '20~60대 — 아침 준비가 짧으면 좋겠을 때',
+      care: 2, careNote: '감고 타월로만 말려도 돼요. 다만 4~5주마다 커트가 필요해요.',
+      colors: ['black', 'ash', 'copper'], say: '머리결을 살려 짧고 가볍게, 옆은 귀가 살짝 보이게 다듬어 주세요.'
+    },
+    {
+      id: 14, name: '트렌디 울프컷', en: 'Trendy Wolf Cut', tag: '층이 살아 있는 힙한 중장발',
+      desc: '이마 위 짧은 층과 얼굴 옆 사선 앞머리, 나머지는 길게 두는 요즘 인기 스타일이에요. 자연스럽게 흐트러져도 멋이 살고, 얼굴이 작아 보입니다.',
+      faces: ['둥근형', '각진형', '계란형'], faceNote: '얼굴을 감싸는 사선 앞머리가 볼과 턱선을 가려 갸름하게 보여 줘요.',
+      mood: '트렌디 · 자유로운 · 힙', age: '20~40대 — 변화를 주고 싶을 때',
+      care: 3, careNote: '층이 많아 정돈하지 않아도 자연스럽게 살아나요. 에센스만 살짝.',
+      colors: ['ash', 'burgundy', 'black'], say: '얼굴 옆에는 사선 앞머리를, 이마에는 짧은 층을 넣어 울프컷으로 부탁해요.'
+    },
+    {
+      id: 15, name: '소프트 쉬폰 웨이브', en: 'Soft Chiffon Wave', tag: '비단처럼 흐르는 굵은 물결',
+      desc: '굵고 부드러운 물결이 어깨를 넘어 흐르는 중장발이에요. 부드럽고 여성스러운 분위기로, 격식 있는 자리에도 데일리에도 잘 어울립니다.',
+      faces: ['계란형', '각진형', '긴 얼굴형', '마름형'], faceNote: '부드러운 곡선이 각진 얼굴을 감싸 주고, 굵은 웨이브가 마른 얼굴에 풍성함을 줘요.',
+      mood: '우아 · 부드러움 · 여성스러운', age: '30~70대 — 어떤 자리에도 어울려요',
+      care: 3, careNote: '에센스를 바르고 굵은 고데기나 헤어롤로 물결을 잡아 주세요.',
+      colors: ['choco', 'burgundy', 'beige'], say: '어깨를 넘는 중장발에 굵은 물결 웨이브를, 앞머리는 옆으로 넘겨 주세요.'
+    },
+    {
+      id: 16, name: '레트로 핑거 웨이브', en: 'Retro Finger Wave', tag: '빗결 따라 물결치는 아르데코 단발',
+      desc: '손가락으로 머리를 집어 물결을 만든 아르데코 시대의 핑거 웨이브예요. 한 올도 흐트러짐 없이 고급스럽고, 사진에 특히 잘 담깁니다.',
+      faces: ['계란형', '긴 얼굴형'], faceNote: '정갈한 S자 물결이 얼굴을 감싸 우아한 인상을 주고, 긴 얼굴의 균형을 맞춰 줘요.',
+      mood: '아르데코 · 빈티지 · 고급', age: '30~60대 — 사진, 연회, 무대',
+      care: 5, careNote: '물결을 정성스럽게 잡아야 해서 샵 스타일링이 확실해요. 하루 이틀 유지돼요.',
+      colors: ['black', 'burgundy', 'copper'], say: '턱선 길이로, 빗결 따라 S자 물결이 고르게 나오게 핑거 웨이브 부탁해요.'
+    }
+  ];
+  var STYLE_BY = {};
+  STYLES.forEach(function (s) { STYLE_BY[s.id] = s; });
+
+  var SEASONS = {
+    spring: {
+      name: '봄 웜톤', short: '봄 웜', word: 'Spring', eng: 'Spring Warm',
+      line: '맑고 화사한 봄 햇살 같은 톤',
+      desc: '피부에 노란빛이 은은하게 돌고, 눈동자와 머리결이 부드러운 갈색빛이에요. 밝고 생기 있는 따뜻한 색이 얼굴을 화사하게 만들어 줍니다.',
+      avoid: '차갑고 어두운 회색·보라·블랙 계열은 얼굴을 칙칙하고 피곤해 보이게 해요.',
+      keywords: ['밝음', '따뜻함', '생기'],
+      swatches: [{ n: '피치 코랄', h: '#FF9478' }, { n: '웜 아프리콧', h: '#FFC08A' }, { n: '골든 옐로', h: '#F5D26B' }, { n: '프레시 그린', h: '#A8CF62' }],
+      best: [{ n: '피치 코랄', h: '#FF9A7A' }, { n: '아프리콧', h: '#FFC48F' }, { n: '골든 옐로', h: '#F8D877' }, { n: '프레시 그린', h: '#A8CF62' }, { n: '웜 털리즈', h: '#63C7BE' }, { n: '웜 아이보리', h: '#FFF0D8' }],
+      hair: ['copper', 'beige', 'choco'], styles: [1, 15, 3, 14]
+    },
+    summer: {
+      name: '여름 쿨톤', short: '여름 쿨', word: 'Summer', eng: 'Summer Cool',
+      line: '은은하고 부드러운 여름 안개 같은 톤',
+      desc: '피부가 맑고 푸르스름한 기가 돌며, 부드럽고 은은한 색이 잘 어울려요. 차갑지만 강하지 않은 파스텔 톤이 얼굴을 고와 보이게 합니다.',
+      avoid: '탁하고 노란 끼가 도는 오렌지·카멜·머스터드 계열은 얼굴을 누렇게 보이게 해요.',
+      keywords: ['부드러움', '시원함', '우아'],
+      swatches: [{ n: '라벤더', h: '#B7A8E0' }, { n: '로즈 핑크', h: '#E39BB6' }, { n: '스카이 블루', h: '#9CC4E4' }, { n: '소프트 민트', h: '#9FD8CC' }],
+      best: [{ n: '라벤더', h: '#B7A8E0' }, { n: '로즈 핑크', h: '#E39BB6' }, { n: '스카이 블루', h: '#9CC4E4' }, { n: '소프트 민트', h: '#9FD8CC' }, { n: '쿨 네이비', h: '#5C6FA8' }, { n: '쿨 그레이', h: '#DDE1E8' }],
+      hair: ['ash', 'beige', 'black'], styles: [15, 3, 5, 1]
+    },
+    autumn: {
+      name: '가을 웜톤', short: '가을 웜', word: 'Autumn', eng: 'Autumn Warm',
+      line: '깊고 풍요로운 가을 단풍 같은 톤',
+      desc: '피부에 따뜻한 노란 기가 깊게 깔리고, 이목구비가 차분하며 성숙한 느낌이에요. 깊고 풍부한 가을 색이 기품 있어 보이게 합니다.',
+      avoid: '창백한 파스텔·형광빛·차가운 블루 계열은 얼굴색을 잃어 보이게 해요.',
+      keywords: ['깊음', '따뜻함', '고급'],
+      swatches: [{ n: '테라코타', h: '#B65B3E' }, { n: '올리브 그린', h: '#7E8B4A' }, { n: '머스터드', h: '#D0A03C' }, { n: '딥 브릭', h: '#8C3B30' }],
+      best: [{ n: '테라코타', h: '#B65B3E' }, { n: '올리브', h: '#7E8B4A' }, { n: '머스터드', h: '#D0A03C' }, { n: '딥 브릭', h: '#8C3B30' }, { n: '카멜', h: '#B98A5B' }, { n: '다크 브라운', h: '#5A3A2A' }],
+      hair: ['choco', 'copper', 'burgundy'], styles: [16, 15, 7, 12]
+    },
+    winter: {
+      name: '겨울 쿨톤', short: '겨울 쿨', word: 'Winter', eng: 'Winter Cool',
+      line: '선명하고 또렷한 겨울 눈빛 같은 톤',
+      desc: '피부가 투명하고 차갑게 보이며, 눈동자와 머리결이 선명한 흑갈색이에요. 또렷하고 강한 색이 얼굴을 확 살려 줍니다.',
+      avoid: '흐리고 탁한 베이지·살구·올리브 계열은 얼굴을 칙칙하게 보이게 해요.',
+      keywords: ['선명함', '차가움', '대비'],
+      swatches: [{ n: '체리 레드', h: '#B0122E' }, { n: '로얄 블루', h: '#26408F' }, { n: '퓨어 화이트', h: '#F4F4F6' }, { n: '에메랄드', h: '#0E7C61' }],
+      best: [{ n: '체리 레드', h: '#B0122E' }, { n: '로얄 블루', h: '#26408F' }, { n: '퓨어 화이트', h: '#F4F4F6' }, { n: '에메랄드', h: '#0E7C61' }, { n: '마젠타', h: '#A8247A' }, { n: '잉크 블랙', h: '#17171A' }],
+      hair: ['black', 'burgundy', 'ash'], styles: [13, 2, 9, 16]
+    }
+  };
+  var SEASON_ORDER = ['spring', 'summer', 'autumn', 'winter'];
+  var CONTRAST = { spring: 'summer', summer: 'spring', autumn: 'winter', winter: 'autumn' };
+
+  var QUIZ = [
+    { q: '손목 안쪽 혈관 색은 어떤가요?', opts: [
+      { t: '초록빛 · 올리브빛', s: '누르거나 푸르스름한 초록', p: { spring: 2, autumn: 2 } },
+      { t: '파랑 · 보라빛', s: '선명한 파랑이나 보라', p: { summer: 2, winter: 2 } }
+    ] },
+    { q: '평소 더 잘 어울리는 액세서리는?', opts: [
+      { t: '골드 · 로즈골드', s: '노란 금빛, 따뜻한 금속', p: { spring: 2, autumn: 2 } },
+      { t: '실버 · 화이트골드', s: '은빛, 차가운 금속', p: { summer: 2, winter: 2 } }
+    ] },
+    { q: '햇빛에 오래 탔을 때 피부 반응은?', opts: [
+      { t: '노랗게 · 구릿빛으로 탄다', s: '태닝이 잘 되는 편', p: { spring: 1, autumn: 2 } },
+      { t: '붉어졌다가 금방 돌아온다', s: '빨갛게 달아오름', p: { summer: 2, winter: 1 } }
+    ] },
+    { q: '입었을 때 얼굴이 화사해 보이는 기본 옷 색은?', opts: [
+      { t: '아이보리 · 살구 · 카멜', s: '따뜻하고 부드러운 색', p: { spring: 2, autumn: 1 } },
+      { t: '화이트 · 라벤더 · 네이비', s: '차갑고 맑은 색', p: { summer: 1, winter: 2 } }
+    ] },
+    { q: '눈동자와 모발의 본래 느낌은?', opts: [
+      { t: '따뜻한 갈색빛, 부드러운 느낌', s: '검정 염색을 해도 갈색 기가 돌아요', p: { spring: 1, autumn: 2 } },
+      { t: '선명한 검정, 차분한 재빛', s: '푸르스름한 검정이나 잿빛', p: { summer: 1, winter: 2 } }
+    ] }
+  ];
+
+  /* ================================================================
+     2. 상태 · 저장
+  ================================================================ */
+  var memStore = {};
+  function lsGet(k) { try { return window.localStorage.getItem(k); } catch (e) { return Object.prototype.hasOwnProperty.call(memStore, k) ? memStore[k] : null; } }
+  function lsSet(k, v) { try { window.localStorage.setItem(k, v); } catch (e) { memStore[k] = v; } }
+  function lsDel(k) { try { window.localStorage.removeItem(k); } catch (e) { delete memStore[k]; } }
+  function ssGet(k) { try { return window.sessionStorage.getItem(k); } catch (e) { return null; } }
+  function ssSet(k, v) { try { window.sessionStorage.setItem(k, v); } catch (e) {} }
+
+  var state = {
+    tab: 'catalog',
+    face: '전체',
+    favOnly: false,
+    fav: {},
+    combos: {},
+    userPhoto: null,
+    styleId: 1,
+    tintKey: 'none',
+    tintOpacity: 45,
+    zoom: 100, tx: 0, ty: 0,
+    mode: 'overlay',
+    ov: { size: 100, x: 0, y: 0, rot: 0, opacity: 85, flip: false },
+    season: 'spring',
+    swatch: 0,
+    compare: false,
+    compareSeason: 'summer',
+    answers: [null, null, null, null, null],
+    result: null
+  };
+  var sheetId = null;
+
+  STYLES.forEach(function (s) {
+    if (lsGet('hcs.fav.' + s.id) === '1') state.fav[s.id] = true;
+    var raw = lsGet('hcs.combo.' + s.id);
+    if (raw) {
+      try { var c = JSON.parse(raw); if (c && c.colorKey) state.combos[s.id] = c; } catch (e) {}
+    }
+  });
+  var rawRes = lsGet('hcs.pcResult');
+  if (rawRes) {
+    try {
+      var rr = JSON.parse(rawRes);
+      if (rr && SEASONS[rr.season]) {
+        state.result = rr;
+        if (rr.answers && rr.answers.length === QUIZ.length) state.answers = rr.answers.slice();
+      }
+    } catch (e) {}
+  }
+
+  /* ================================================================
+     3. 작은 도우미
+  ================================================================ */
+  function pad2(n) { return (n < 10 ? '0' : '') + n; }
+  function esc(s) {
+    return String(s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+  function fmtDate(iso) {
+    var d = iso ? new Date(iso) : new Date();
+    if (isNaN(d.getTime())) d = new Date();
+    return d.getFullYear() + '. ' + (d.getMonth() + 1) + '. ' + d.getDate() + '.';
+  }
+  var HEART_PATH = 'M12 20.2 5.6 14.2C2.9 11.8 2.4 9 3.7 6.9 4.9 4.9 7.5 4.3 9.6 5.6c.9.6 1.7 1.4 2.4 2.4.7-1 1.5-1.8 2.4-2.4 2.1-1.3 4.7-.7 5.9 1.3 1.3 2.1.8 4.9-1.9 7.3L12 20.2z';
+  function heartSvg() { return '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="' + HEART_PATH + '"/></svg>'; }
+  function checkSvg() { return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>'; }
+  function dots(care) {
+    var out = '<span class="dots" aria-hidden="true">';
+    for (var i = 1; i <= 5; i++) out += (i <= care ? '●' : '<span class="off">○</span>');
+    return out + '</span>';
+  }
+  function styleImg(id) { return 'assets/style-' + pad2(id) + '.jpg'; }
+  function ovStyleImg(id) { return 'assets/hair-' + pad2(id) + '.webp'; }
+
+  var toastTimer = null;
+  function toast(msg) {
+    var el = $('toast');
+    el.textContent = msg;
+    el.hidden = false;
+    el.style.animation = 'none';
+    void el.offsetWidth;
+    el.style.animation = '';
+    if (toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { el.hidden = true; }, 2400);
+  }
+
+  /* ================================================================
+     4. 탭
+  ================================================================ */
+  var TABS = ['catalog', 'studio', 'color', 'saved'];
+  function showTab(name) {
+    if (TABS.indexOf(name) < 0) name = 'catalog';
+    state.tab = name;
+    TABS.forEach(function (t) { $('tab-' + t).hidden = (t !== name); });
+    var btns = document.querySelectorAll('.tab-btn');
+    for (var i = 0; i < btns.length; i++) {
+      var on = btns[i].getAttribute('data-tab') === name;
+      btns[i].classList.toggle('on', on);
+      btns[i].setAttribute('aria-selected', on ? 'true' : 'false');
+    }
+    if (name === 'saved') renderSaved();
+    if (name === 'color') { updateFaces(); updateDrape(); }
+    if (name === 'studio') { updateFaces(); updateComboLine(); applyOvTransform(); }
+    window.scrollTo(0, 0);
+  }
+
+  /* ================================================================
+     5. 카탈로그
+  ================================================================ */
+  function buildFaceChips() {
+    var all = ['전체'].concat(FACE_SHAPES);
+    $('faceChips').innerHTML = all.map(function (f) {
+      return '<button type="button" class="chip" data-face="' + esc(f) + '" aria-pressed="' + (state.face === f ? 'true' : 'false') + '">' + esc(f) + '</button>';
+    }).join('');
+  }
+
+  function renderCatalog() {
+    var list = STYLES.filter(function (s) {
+      if (state.face !== '전체' && s.faces.indexOf(state.face) < 0) return false;
+      if (state.favOnly && !state.fav[s.id]) return false;
+      return true;
+    });
+    var grid = $('catalogGrid');
+    grid.innerHTML = list.map(function (s) {
+      var isFav = !!state.fav[s.id];
+      return '<article class="card' + (isFav ? ' is-fav' : '') + '" data-id="' + s.id + '">' +
+        '<button type="button" class="card-open" data-open="' + s.id + '" aria-label="No.' + pad2(s.id) + ' ' + esc(s.name) + ' 자세히 보기">' +
+          '<img class="card-img" src="' + styleImg(s.id) + '" alt="' + esc(s.name) + ' 스타일 사진" width="376" height="376" loading="lazy">' +
+          '<span class="card-cap"><span class="card-no">No.' + pad2(s.id) + '</span><span class="card-name">' + esc(s.name) + '</span></span>' +
+          '<span class="card-tag">' + esc(s.tag) + '</span>' +
+        '</button>' +
+        '<button type="button" class="fav-btn" data-fav="' + s.id + '" aria-pressed="' + (isFav ? 'true' : 'false') + '" aria-label="' + esc(s.name) + ' ' + (isFav ? '찜 해제' : '찜하기') + '">' + heartSvg() + '</button>' +
+      '</article>';
+    }).join('');
+    $('catalogEmpty').hidden = list.length > 0;
+    $('catalogCount').textContent = '전체 16가지 가운데 ' + list.length + '가지' + (state.face !== '전체' ? ' · ' + state.face : '') + (state.favOnly ? ' · 찜한 것만' : '');
+  }
+
+  function syncFavUI(id) {
+    var on = !!state.fav[id];
+    var btns = document.querySelectorAll('[data-fav="' + id + '"]');
+    for (var i = 0; i < btns.length; i++) {
+      btns[i].setAttribute('aria-pressed', on ? 'true' : 'false');
+      var label = btns[i].getAttribute('aria-label');
+      if (label) btns[i].setAttribute('aria-label', label.replace(on ? '찜하기' : '찜 해제', on ? '찜 해제' : '찜하기'));
+      var card = btns[i].closest('.card');
+      if (card) card.classList.toggle('is-fav', on);
+    }
+    var sh = $('sheetFavBtn');
+    if (sheetId === id) {
+      sh.setAttribute('aria-pressed', on ? 'true' : 'false');
+      var txt = sh.querySelector('.btn-txt');
+      if (txt) txt.textContent = on ? '찜했어요' : '찜하기';
+    }
+    updateBadge();
+  }
+
+  function toggleFav(id) {
+    var on = !state.fav[id];
+    if (on) { state.fav[id] = true; lsSet('hcs.fav.' + id, '1'); }
+    else { delete state.fav[id]; lsDel('hcs.fav.' + id); }
+    syncFavUI(id);
+    if (state.favOnly) renderCatalog();
+    renderSaved();
+    toast(on ? '찜했어요. ‘내 보관함’에서 볼 수 있어요' : '찜을 풀었어요');
+  }
+
+  function removeFav(id) {
+    delete state.fav[id]; lsDel('hcs.fav.' + id);
+    delete state.combos[id]; lsDel('hcs.combo.' + id);
+    syncFavUI(id);
+    if (state.favOnly) renderCatalog();
+    updateComboLine();
+    renderSaved();
+    toast('찜에서 뺐어요. 다시 찜하면 새로 저장돼요');
+  }
+
+  /* ---------- 상세 시트 ---------- */
+  function openSheet(id) {
+    var s = STYLE_BY[id];
+    if (!s) return;
+    sheetId = id;
+    $('sheetNo').textContent = 'No.' + pad2(s.id);
+    $('sheetName').textContent = s.name;
+    $('sheetEn').textContent = s.en;
+    $('sheetImg').src = styleImg(s.id);
+    $('sheetImg').alt = s.name + ' 스타일 사진';
+    $('sheetTag').textContent = s.tag;
+    $('sheetDesc').textContent = s.desc;
+    $('sheetFaces').textContent = s.faces.join(' · ');
+    $('sheetFaceNote').textContent = s.faceNote;
+    $('sheetMood').textContent = s.mood;
+    $('sheetAge').textContent = s.age;
+    $('sheetCare').innerHTML = dots(s.care) + ' <span>' + CARE_LABEL[s.care] + '</span>';
+    $('sheetCareNote').textContent = s.careNote;
+    $('sheetColors').innerHTML = s.colors.map(function (k) {
+      var h = HAIR_BY[k];
+      return '<span class="color-chip"><i style="background:' + h.hex + '"></i>' + esc(h.name) + '</span>';
+    }).join('');
+    $('sheetSay').textContent = '“' + s.say + '”';
+    $('sheetCompareBtn').setAttribute('data-compare', String(s.id));
+    $('sheetFavBtn').setAttribute('data-fav', String(s.id));
+    var sh = $('sheetFavBtn');
+    sh.setAttribute('aria-pressed', state.fav[id] ? 'true' : 'false');
+    sh.querySelector('.btn-txt').textContent = state.fav[id] ? '찜했어요' : '찜하기';
+    $('sheetBack').hidden = false;
+    document.documentElement.classList.add('locked');
+    setTimeout(function () { $('sheetClose').focus(); }, 40);
+  }
+  function closeSheet() {
+    $('sheetBack').hidden = true;
+    sheetId = null;
+    document.documentElement.classList.remove('locked');
+  }
+
+  /* ================================================================
+     6. 거울 앞 (내 사진 테스트)
+  ================================================================ */
+  function buildStrip() {
+    $('strip').innerHTML = STYLES.map(function (s) {
+      return '<button type="button" class="strip-btn" data-strip="' + s.id + '" aria-pressed="false" aria-label="No.' + pad2(s.id) + ' ' + esc(s.name) + '">' +
+        '<img src="' + styleImg(s.id) + '" alt="" width="64" height="64">' +
+        '<span>' + pad2(s.id) + '</span></button>';
+    }).join('');
+  }
+
+  function buildTintChips() {
+    $('tintRow').innerHTML = HAIR.map(function (h) {
+      return '<button type="button" class="tint-chip' + (h.hex ? '' : ' no') + '" data-tint="' + h.key + '" aria-pressed="false">' +
+        (h.hex ? '<i style="background:' + h.hex + '"></i>' : '<i></i>') +
+        '<span>' + esc(h.name) + '</span></button>';
+    }).join('');
+  }
+
+  function updateTint() {
+    var h = HAIR_BY[state.tintKey];
+    var on = !!(h && h.hex);
+    var eff = ((state.tintOpacity / 100) * 0.9).toFixed(2);
+    ['myTint', 'styleTint', 'ovTint'].forEach(function (id) {
+      var el = $(id);
+      if (on) {
+        el.style.backgroundColor = h.hex;
+        el.style.opacity = eff;
+        el.hidden = false;
+      } else {
+        el.hidden = true;
+      }
+    });
+    var chips = document.querySelectorAll('[data-tint]');
+    for (var i = 0; i < chips.length; i++) {
+      chips[i].setAttribute('aria-pressed', chips[i].getAttribute('data-tint') === state.tintKey ? 'true' : 'false');
+    }
+    $('tintOpacity').disabled = !on;
+    $('tintOpacity').value = String(state.tintOpacity);
+    $('tintOpacityOut').textContent = state.tintOpacity + '%';
+  }
+
+  function applyTransform() {
+    var img = $('myPhoto');
+    img.style.transform = 'translate(' + state.tx + '%, ' + state.ty + '%) scale(' + (state.zoom / 100) + ')';
+    $('zoomOut').textContent = state.zoom + '%';
+    $('txOut').textContent = state.tx === 0 ? '가운데' : (state.tx < 0 ? '왼쪽 ' + (-state.tx) : '오른쪽 ' + state.tx);
+    $('tyOut').textContent = state.ty === 0 ? '가운데' : (state.ty < 0 ? '위 ' + (-state.ty) : '아래 ' + state.ty);
+  }
+
+  function applyPhoto() {
+    var img = $('myPhoto');
+    var has = !!state.userPhoto;
+    if (has) {
+      img.src = state.userPhoto;
+      img.hidden = false;
+      $('myStageEmpty').hidden = true;
+      $('ovPhoto').src = state.userPhoto;
+      $('ovPhoto').hidden = false;
+      $('ovEmpty').hidden = true;
+      $('ovHair').hidden = false;
+      $('ovStage').classList.remove('no-photo');
+    } else {
+      img.hidden = true;
+      img.removeAttribute('src');
+      $('myStageEmpty').hidden = false;
+      $('ovPhoto').hidden = true;
+      $('ovPhoto').removeAttribute('src');
+      $('ovEmpty').hidden = false;
+      $('ovHair').hidden = true;
+      $('ovStage').classList.add('no-photo');
+    }
+    $('photoClear').hidden = !has;
+    var dis = !has;
+    ['zoomRange', 'txRange', 'tyRange', 'adjustReset'].forEach(function (id) { $(id).disabled = dis; });
+    ['ovSize', 'ovX', 'ovY', 'ovRot', 'ovOpacity', 'ovFlip', 'ovReset'].forEach(function (id) { $(id).disabled = dis; });
+    $('zoomRange').value = String(state.zoom);
+    $('txRange').value = String(state.tx);
+    $('tyRange').value = String(state.ty);
+    applyTransform();
+    syncOvInputs();
+    applyOvTransform();
+    updateFaces();
+  }
+
+  /* ---------- 내 사진에 입혀보기 (오버레이) ---------- */
+  function applyOvTransform() {
+    var el = $('ovHair');
+    var ov = state.ov;
+    var sx = (ov.flip ? -1 : 1) * (ov.size / 100);
+    var sy = ov.size / 100;
+    el.style.transform = 'translate(-50%, -50%) translate(' + ov.x + '%, ' + ov.y + '%) rotate(' + ov.rot + 'deg) scale(' + sx + ', ' + sy + ')';
+    el.style.opacity = String(ov.opacity / 100);
+    $('ovSizeOut').textContent = ov.size + '%';
+    $('ovXOut').textContent = ov.x === 0 ? '가운데' : (ov.x < 0 ? '왼쪽 ' + (-ov.x) : '오른쪽 ' + ov.x);
+    $('ovYOut').textContent = ov.y === 0 ? '가운데' : (ov.y < 0 ? '위 ' + (-ov.y) : '아래 ' + ov.y);
+    $('ovRotOut').textContent = ov.rot + '°';
+    $('ovOpacityOut').textContent = ov.opacity + '%';
+    $('ovFlip').setAttribute('aria-pressed', ov.flip ? 'true' : 'false');
+  }
+
+  function syncOvInputs() {
+    $('ovSize').value = String(state.ov.size);
+    $('ovX').value = String(state.ov.x);
+    $('ovY').value = String(state.ov.y);
+    $('ovRot').value = String(state.ov.rot);
+    $('ovOpacity').value = String(state.ov.opacity);
+  }
+
+  function setMode(m) {
+    var mode = (m === 'compare') ? 'compare' : 'overlay';
+    state.mode = mode;
+    $('overlayPane').hidden = (mode !== 'overlay');
+    $('ovAdjust').hidden = (mode !== 'overlay');
+    $('comparePane').hidden = (mode !== 'compare');
+    $('compareAdjust').hidden = (mode !== 'compare');
+    [$('modeOverlayBtn'), $('modeCompareBtn')].forEach(function (b) {
+      var on = b.getAttribute('data-mode') === mode;
+      b.setAttribute('aria-selected', on ? 'true' : 'false');
+    });
+    if (mode === 'overlay') applyOvTransform();
+  }
+
+  function resetOv() {
+    state.ov.size = 100; state.ov.x = 0; state.ov.y = 0; state.ov.rot = 0; state.ov.opacity = 85; state.ov.flip = false;
+    syncOvInputs();
+    applyOvTransform();
+  }
+
+  function updateFaces() {
+    var src = state.userPhoto || styleImg(1);
+    ['faceA', 'faceB'].forEach(function (id) {
+      var el = $(id);
+      if (!el) return;
+      if (el.getAttribute('src') !== src) el.setAttribute('src', src);
+      el.classList.toggle('is-user', !!state.userPhoto);
+    });
+    var note = $('drapeNote');
+    if (note) {
+      note.textContent = state.userPhoto
+        ? '내 사진으로 비교하고 있어요. 사진은 이 기기 안에서만 쓰였어요.'
+        : '샘플 모델로 비교하고 있어요. ‘내 사진 테스트’에서 사진을 불러오면 내 얼굴로 바뀌어요.';
+    }
+  }
+
+  function updateComboLine() {
+    var c = state.combos[state.styleId];
+    var el = $('comboLine');
+    if (c) {
+      el.hidden = false;
+      el.innerHTML = '저장된 조합 — <b>' + esc(c.colorName) + '</b>' + (c.memo ? ' · “' + esc(c.memo) + '”' : '') + ' <span>(' + fmtDate(c.at) + ')</span>';
+    } else {
+      el.hidden = true;
+      el.textContent = '';
+    }
+  }
+
+  function setStyle(id) {
+    var s = STYLE_BY[id];
+    if (!s) return;
+    state.styleId = id;
+    var img = $('stylePhoto');
+    img.src = styleImg(id);
+    img.alt = s.name + ' 스타일';
+    $('styleCaption').innerHTML = 'No.' + pad2(id) + ' ' + esc(s.name) + '<small>선택한 스타일</small>';
+    $('ovStyle').src = ovStyleImg(id);
+    $('ovStyle').alt = s.name + ' 헤어스타일';
+    $('ovCaption').innerHTML = 'No.' + pad2(id) + ' ' + esc(s.name) + '<small>손가락으로 끌어 위치를 맞춰 보세요</small>';
+    var btns = $('strip').querySelectorAll('.strip-btn');
+    for (var i = 0; i < btns.length; i++) {
+      var on = parseInt(btns[i].getAttribute('data-strip'), 10) === id;
+      btns[i].setAttribute('aria-pressed', on ? 'true' : 'false');
+    }
+    var c = state.combos[id];
+    if (c) {
+      state.tintKey = HAIR_BY[c.colorKey] ? c.colorKey : 'none';
+      if (typeof c.opacity === 'number') state.tintOpacity = c.opacity;
+      $('comboMemo').value = c.memo || '';
+      $('tintOpacity').value = String(state.tintOpacity);
+    }
+    updateTint();
+    var saveBtn = $('comboSave');
+    saveBtn.classList.remove('done');
+    saveBtn.textContent = '이 조합 찜 목록에 저장';
+    updateComboLine();
+    var cur = $('strip').querySelector('.strip-btn[aria-pressed="true"]');
+    if (cur && cur.scrollIntoView) {
+      try { cur.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' }); }
+      catch (e) { try { cur.scrollIntoView(false); } catch (e2) {} }
+    }
+  }
+
+  function saveCombo() {
+    var id = state.styleId;
+    var h = HAIR_BY[state.tintKey];
+    var memo = ($('comboMemo').value || '').replace(/\s+/g, ' ').trim().slice(0, 60);
+    var combo = {
+      styleId: id,
+      colorKey: state.tintKey,
+      colorName: h ? h.name : '염색 없음',
+      hex: h ? h.hex : '',
+      opacity: state.tintOpacity,
+      memo: memo,
+      at: new Date().toISOString()
+    };
+    state.combos[id] = combo;
+    lsSet('hcs.combo.' + id, JSON.stringify(combo));
+    if (!state.fav[id]) { state.fav[id] = true; lsSet('hcs.fav.' + id, '1'); }
+    syncFavUI(id);
+    if (state.favOnly) renderCatalog();
+    updateComboLine();
+    renderSaved();
+    var btn = $('comboSave');
+    btn.classList.add('done');
+    btn.textContent = '저장했어요 ✓';
+    setTimeout(function () { btn.classList.remove('done'); btn.textContent = '이 조합 찜 목록에 저장'; }, 1800);
+    toast('‘' + STYLE_BY[id].name + '’ 조합을 찜 목록에 저장했어요');
+  }
+
+  function gotoCompare(id) {
+    closeSheet();
+    showTab('studio');
+    setMode('compare');
+    setStyle(id);
+    updateFaces();
+    setTimeout(function () {
+      var b = $('board');
+      if (b && b.scrollIntoView) { try { b.scrollIntoView({ behavior: 'smooth', block: 'center' }); } catch (e) { b.scrollIntoView(); } }
+    }, 60);
+  }
+
+  /* ================================================================
+     7. 드레이프 컬러 비교
+  ================================================================ */
+  function buildSeasonTabs() {
+    $('seasonTabs').innerHTML = SEASON_ORDER.map(function (k) {
+      var s = SEASONS[k];
+      return '<button type="button" class="season-tab" data-season="' + k + '" aria-pressed="false">' + esc(s.short) + '<small>' + esc(s.word) + '</small></button>';
+    }).join('');
+    $('compareSeasonChips').innerHTML = SEASON_ORDER.map(function (k) {
+      return '<button type="button" class="mini-chip" data-compare-season="' + k + '" aria-pressed="false">' + esc(SEASONS[k].short) + '</button>';
+    }).join('');
+  }
+
+  function updateDrape() {
+    var a = SEASONS[state.season];
+    if (state.swatch >= a.swatches.length) state.swatch = 0;
+    var sw = a.swatches[state.swatch];
+    var A = $('drapeA');
+    A.style.backgroundColor = sw.h;
+    $('drapeTagA').textContent = a.short + ' · ' + sw.n;
+
+    var sts = document.querySelectorAll('[data-season]');
+    for (var i = 0; i < sts.length; i++) sts[i].setAttribute('aria-pressed', sts[i].getAttribute('data-season') === state.season ? 'true' : 'false');
+
+    $('drapeSwatches').innerHTML = a.swatches.map(function (c, idx) {
+      return '<button type="button" class="swatch" data-swatch="' + idx + '" aria-pressed="' + (idx === state.swatch ? 'true' : 'false') + '">' +
+        '<i style="background:' + c.h + '"></i><span>' + esc(c.n) + '</span></button>';
+    }).join('');
+    $('drapeNow').textContent = '지금 두른 천: ' + sw.n + ' (' + sw.h + ') — 천을 바꿔 가며 얼굴이 밝아 보이는 색을 찾아보세요.';
+
+    $('drapeWrap').setAttribute('data-mode', state.compare ? 'split' : 'single');
+    $('drapeB').hidden = !state.compare;
+    $('compareSeasonWrap').hidden = !state.compare;
+    $('compareToggle').setAttribute('aria-pressed', state.compare ? 'true' : 'false');
+
+    if (state.compare) {
+      var b = SEASONS[state.compareSeason];
+      var swb = b.swatches[state.swatch % b.swatches.length];
+      $('drapeB').style.backgroundColor = swb.h;
+      $('drapeTagB').textContent = b.short + ' · ' + swb.n;
+    }
+    var cbs = document.querySelectorAll('[data-compare-season]');
+    for (var j = 0; j < cbs.length; j++) cbs[j].setAttribute('aria-pressed', cbs[j].getAttribute('data-compare-season') === state.compareSeason ? 'true' : 'false');
+  }
+
+  /* ================================================================
+     8. 5문항 진단
+  ================================================================ */
+  function renderQuiz() {
+    $('quizList').innerHTML = QUIZ.map(function (q, qi) {
+      return '<div class="quiz-card" data-qi="' + qi + '">' +
+        '<div class="q-head"><span class="q-no" aria-hidden="true">' + (qi + 1) + '</span><h3 class="q-title">' + (qi + 1) + '. ' + esc(q.q) + '</h3></div>' +
+        '<div class="q-opts">' + q.opts.map(function (o, oi) {
+          return '<button type="button" class="opt" data-q="' + qi + '" data-o="' + oi + '" aria-pressed="' + (state.answers[qi] === oi ? 'true' : 'false') + '">' +
+            '<span class="opt-key" aria-hidden="true">' + (oi === 0 ? 'A' : 'B') + '</span>' +
+            '<span class="opt-txt"><b>' + esc(o.t) + '</b><small>' + esc(o.s) + '</small></span>' +
+            '<span class="opt-check" aria-hidden="true">' + checkSvg() + '</span></button>';
+        }).join('') + '</div></div>';
+    }).join('');
+    updateQuizSubmit();
+  }
+
+  function updateQuizSubmit() {
+    var done = 0;
+    for (var i = 0; i < state.answers.length; i++) if (state.answers[i] !== null && state.answers[i] !== undefined) done++;
+    $('quizSubmit').disabled = done < QUIZ.length;
+    $('quizProgress').textContent = done + ' / ' + QUIZ.length + ' 문항 선택' + (done === QUIZ.length ? ' — 결과를 볼 수 있어요' : '');
+  }
+
+  function computeResult(answers) {
+    var scores = { spring: 0, summer: 0, autumn: 0, winter: 0 };
+    var maxes = { spring: 0, summer: 0, autumn: 0, winter: 0 };
+    QUIZ.forEach(function (q, qi) {
+      var oi = answers[qi];
+      if (oi === null || oi === undefined) return;
+      var p = q.opts[oi].p;
+      SEASON_ORDER.forEach(function (k) { if (p[k]) scores[k] += p[k]; });
+    });
+    QUIZ.forEach(function (q) {
+      SEASON_ORDER.forEach(function (k) {
+        var m = 0;
+        q.opts.forEach(function (o) { if (o.p[k] && o.p[k] > m) m = o.p[k]; });
+        maxes[k] += m;
+      });
+    });
+    var maxScore = Math.max(scores.spring, scores.summer, scores.autumn, scores.winter);
+    var cands = SEASON_ORDER.filter(function (k) { return scores[k] === maxScore; });
+    var warmSide = (scores.spring + scores.autumn) >= (scores.summer + scores.winter);
+    var pick = cands[0];
+    for (var i = 0; i < cands.length; i++) {
+      var isWarm = (cands[i] === 'spring' || cands[i] === 'autumn');
+      if (isWarm === warmSide) { pick = cands[i]; break; }
+    }
+    var match = Math.round((maxScore / maxes[pick]) * 100);
+    return { season: pick, scores: scores, answers: answers.slice(), match: match, at: new Date().toISOString() };
+  }
+
+  function renderResult(res) {
+    var box = $('quizResult');
+    if (!res) { box.hidden = true; box.innerHTML = ''; return; }
+    var sea = SEASONS[res.season];
+    box.hidden = false;
+    box.innerHTML =
+      '<span class="res-kicker">진단 결과</span>' +
+      '<h3 class="res-season">' + esc(sea.name) + '</h3>' +
+      '<p class="res-eng">' + esc(sea.eng) + '</p>' +
+      '<p class="res-line">' + esc(sea.line) + '</p>' +
+      '<p class="res-match">5문항 가운데 <b>' + res.match + '%</b>가 ' + esc(sea.short) + ' 쪽이었어요.</p>' +
+      '<div class="res-kw">' + sea.keywords.map(function (k) { return '<span class="kw">' + esc(k) + '</span>'; }).join('') + '</div>' +
+      '<p class="res-desc">' + esc(sea.desc) + '</p>' +
+      '<p class="res-avoid"><b>피하면 좋은 색</b> ' + esc(sea.avoid) + '</p>' +
+      '<h4 class="res-h">추천 베스트 컬러 6</h4>' +
+      '<div class="best-grid">' + sea.best.map(function (c) { return '<div class="best"><i style="background:' + c.h + '"></i><span>' + esc(c.n) + '</span></div>'; }).join('') + '</div>' +
+      '<h4 class="res-h">어울리는 추천 헤어 컬러</h4>' +
+      '<div class="hair-rec">' + sea.hair.map(function (k) {
+        var h = HAIR_BY[k];
+        return '<button type="button" class="rec-hair" data-use-hair="' + k + '"><i style="background:' + h.hex + '"></i><span>' + esc(h.name) + '</span><small>거울 앞에서 미리 보기 ›</small></button>';
+      }).join('') + '</div>' +
+      '<h4 class="res-h">찰떡 헤어스타일</h4>' +
+      '<div class="rec-styles">' + sea.styles.map(function (id) {
+        var s = STYLE_BY[id];
+        return '<button type="button" class="rec-style" data-compare="' + id + '"><img src="' + styleImg(id) + '" alt="" width="120" height="120"><span>No.' + pad2(id) + ' ' + esc(s.name) + '</span></button>';
+      }).join('') + '</div>' +
+      '<div class="res-actions"><button type="button" class="btn ghost sm" data-retry="1">다시 진단하기</button></div>';
+  }
+
+  function submitQuiz() {
+    if (state.answers.indexOf(null) >= 0) return;
+    var res = computeResult(state.answers);
+    state.result = res;
+    lsSet('hcs.pcResult', JSON.stringify(res));
+    renderResult(res);
+    renderSaved();
+    toast('진단 결과: ' + SEASONS[res.season].name);
+    setTimeout(function () {
+      var r = $('quizResult');
+      if (r && r.scrollIntoView) { try { r.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e) { r.scrollIntoView(); } }
+    }, 80);
+  }
+
+  function retryQuiz() {
+    state.answers = [null, null, null, null, null];
+    renderQuiz();
+    $('quizResult').hidden = true;
+    var p = $('quizPanel');
+    if (p && p.scrollIntoView) { try { p.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e) {} }
+  }
+
+  /* ================================================================
+     9. 보관함 · 요약 카드
+  ================================================================ */
+  function favIds() {
+    return STYLES.filter(function (s) { return state.fav[s.id]; }).map(function (s) { return s.id; });
+  }
+  function updateBadge() {
+    var n = favIds().length;
+    var b = $('favBadge');
+    if (n > 0) { b.hidden = false; b.textContent = String(n); } else { b.hidden = true; }
+  }
+
+  function renderSaved() {
+    var ids = favIds();
+    var list = $('favList');
+    if (!ids.length) {
+      list.innerHTML = '<p class="muted">아직 찜한 스타일이 없어요.<br><button type="button" class="link-btn" data-goto="catalog">스타일 16선 보러 가기</button></p>';
+    } else {
+      list.innerHTML = ids.map(function (id) {
+        var s = STYLE_BY[id];
+        var c = state.combos[id];
+        var chtml = '';
+        if (c) {
+          chtml = '<span class="fav-combo">' + (c.hex ? '<i style="background:' + c.hex + '"></i>' : '') + esc(c.colorName) + (c.memo ? ' · “' + esc(c.memo) + '”' : '') + '</span>';
+        }
+        return '<div class="fav-row" data-id="' + id + '">' +
+          '<img class="fav-thumb" src="' + styleImg(id) + '" alt="" width="68" height="68">' +
+          '<div class="fav-info"><button type="button" class="fav-name" data-open="' + id + '"><span class="card-no">No.' + pad2(id) + '</span> ' + esc(s.name) + '</button>' + chtml + '</div>' +
+          '<div class="fav-acts"><button type="button" class="mini-btn" data-compare="' + id + '">비교</button><button type="button" class="mini-btn ghost" data-remove="' + id + '" aria-label="' + esc(s.name) + ' 찜 빼기">빼기</button></div>' +
+        '</div>';
+      }).join('');
+    }
+    $('favCount').textContent = ids.length ? ids.length + '가지' : '';
+    renderSavedResult();
+    renderSalonCard();
+    updateBadge();
+  }
+
+  function renderSavedResult() {
+    var box = $('savedResult');
+    if (!state.result) {
+      box.innerHTML = '<p class="muted">아직 진단 결과가 없어요.<br><button type="button" class="link-btn" data-goto="color">퍼스널 컬러 진단하러 가기</button></p>';
+      return;
+    }
+    var sea = SEASONS[state.result.season];
+    box.innerHTML =
+      '<div class="res-line-row"><span class="season-badge">' + esc(sea.name) + '</span><span class="res-date">' + fmtDate(state.result.at) + ' 진단</span></div>' +
+      '<p class="res-line2">' + esc(sea.line) + '</p>' +
+      '<div class="best-grid">' + sea.best.map(function (c) { return '<div class="best"><i style="background:' + c.h + '"></i><span>' + esc(c.n) + '</span></div>'; }).join('') + '</div>' +
+      '<p style="margin:8px 0 0"><button type="button" class="link-btn" data-goto="color">전체 결과 다시 보기</button></p>';
+  }
+
+  function salonLines() {
+    var ids = favIds();
+    var lines = ['[헤어 & 퍼스널 컬러 스튜디오 — 살롱 요약 카드]'];
+    if (state.result) {
+      var sea = SEASONS[state.result.season];
+      lines.push('· 퍼스널 컬러: ' + sea.name + ' (' + sea.eng + ')');
+      lines.push('· 추천 헤어 컬러: ' + sea.hair.map(function (k) { return HAIR_BY[k].name; }).join(', '));
+    }
+    if (ids.length) {
+      lines.push('· 찜한 스타일 (' + ids.length + '가지):');
+      ids.forEach(function (id, i) {
+        var s = STYLE_BY[id];
+        var c = state.combos[id];
+        var extra = [];
+        if (c) { extra.push('컬러 ' + c.colorName); if (c.memo) extra.push('메모: ' + c.memo); }
+        lines.push('  ' + (i + 1) + '. No.' + pad2(id) + ' ' + s.name + (extra.length ? ' — ' + extra.join(' / ') : ''));
+      });
+    }
+    if (!state.result && !ids.length) lines.push('아직 정리된 내용이 없어요. 스타일을 찜하거나 퍼스널 컬러 진단을 해 보세요.');
+    return lines;
+  }
+
+  function renderSalonCard() {
+    var ids = favIds();
+    var today = fmtDate(null);
+    var html = '<div class="salon-head"><span class="salon-brand">헤어 &amp; 퍼스널 컬러 스튜디오</span><span class="salon-date">' + today + '</span></div>' +
+      '<h4>살롱 미팅 카드</h4>';
+    if (!state.result && !ids.length) {
+      html += '<p class="muted" style="margin:0">아직 정리된 내용이 없어요. 스타일을 찜하거나 퍼스널 컬러 진단을 하면 여기에 요약이 만들어져요.</p>';
+    } else {
+      html += '<dl class="salon-dl">';
+      if (state.result) {
+        var sea = SEASONS[state.result.season];
+        html += '<dt>퍼스널 컬러</dt><dd>' + esc(sea.name) + ' · ' + esc(sea.short) + ' 쪽이 잘 받는 편</dd>';
+        html += '<dt>추천 헤어 컬러</dt><dd>' + sea.hair.map(function (k) { return esc(HAIR_BY[k].name); }).join(', ') + '</dd>';
+      }
+      if (ids.length) {
+        html += '<dt>찜한 스타일</dt><dd><ol>' + ids.map(function (id) {
+          var s = STYLE_BY[id];
+          var c = state.combos[id];
+          var extra = '';
+          if (c) extra = '<br><span style="font-size:13px;color:#6A5357">컬러 ' + esc(c.colorName) + (c.memo ? ' · “' + esc(c.memo) + '”' : '') + '</span>';
+          return '<li>No.' + pad2(id) + ' ' + esc(s.name) + extra + '</li>';
+        }).join('') + '</ol></dd>';
+      }
+      html += '<dt>요청</dt><dd>위 스타일 가운데 얼굴형에 맞는 것으로 상담받고 싶어요.</dd>';
+      html += '</dl>';
+    }
+    $('salonCard').innerHTML = html;
+    $('salonText').value = salonLines().join('\n');
+  }
+
+  function copyCard() {
+    var text = salonLines().join('\n');
+    function fallback() {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.top = '0';
+      ta.style.left = '-9999px';
+      document.body.appendChild(ta);
+      ta.select();
+      var ok = false;
+      try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+      document.body.removeChild(ta);
+      if (ok) {
+        toast('요약 글을 복사했어요. 카카오톡에 붙여 넣어 보세요');
+      } else {
+        var st = $('salonText');
+        if (st) { try { st.focus(); st.select(); } catch (e3) {} }
+        toast('아래 ‘미용실에서 보여줄 글’을 길게 눌러 전체 선택한 뒤 복사해 주세요');
+      }
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () { toast('요약 글을 복사했어요. 카카오톡에 붙여 넣어 보세요'); }, fallback);
+    } else {
+      fallback();
+    }
+  }
+
+  /* ================================================================
+     10. 배경 음악
+  ================================================================ */
+  var bgm = $('bgm');
+  function setBgmVolume(v) {
+    var pct = Math.max(0, Math.min(100, v));
+    bgm.volume = pct / 100;
+    $('volRange').value = String(pct);
+    $('volOut').textContent = pct + '%';
+  }
+  function updateSoundUI() {
+    var on = !bgm.paused;
+    $('bgmToggle').setAttribute('aria-pressed', on ? 'true' : 'false');
+    $('bgmLabel').textContent = on ? '음악 끄기' : '음악 켜기';
+  }
+  var savedVol = ssGet('hcs.vol');
+  setBgmVolume(savedVol !== null ? parseInt(savedVol, 10) : 45);
+  bgm.addEventListener('play', updateSoundUI);
+  bgm.addEventListener('pause', updateSoundUI);
+  updateSoundUI();
+
+  $('bgmToggle').addEventListener('click', function () {
+    if (bgm.paused) {
+      var p = bgm.play();
+      if (p && p.catch) p.catch(function () { toast('음악을 재생하지 못했어요. 잠시 뒤 다시 눌러 주세요'); });
+    } else {
+      bgm.pause();
+    }
+  });
+  $('volRange').addEventListener('input', function () {
+    var v = parseInt(this.value, 10);
+    if (isNaN(v)) v = 45;
+    setBgmVolume(v);
+    ssSet('hcs.vol', String(v));
+  });
+
+  /* ================================================================
+     11. 입력 연결
+  ================================================================ */
+  $('photoInput').addEventListener('change', function (e) {
+    var f = e.target.files && e.target.files[0];
+    if (!f) return;
+    if (f.type && f.type.indexOf('image/') !== 0) { toast('사진 파일만 불러올 수 있어요'); return; }
+    var reader = new FileReader();
+    reader.onload = function () {
+      state.userPhoto = reader.result;
+      state.zoom = 100; state.tx = 0; state.ty = 0;
+      setMode('overlay');
+      resetOv();
+      applyPhoto();
+      toast('사진을 불러왔어요. 손가락으로 스타일을 끌어 머리 위에 맞춰 보세요');
+    };
+    reader.onerror = function () { toast('사진을 읽지 못했어요. 다른 사진으로 해 보세요'); };
+    reader.readAsDataURL(f);
+    e.target.value = '';
+  });
+
+  $('photoClear').addEventListener('click', function () {
+    state.userPhoto = null;
+    state.zoom = 100; state.tx = 0; state.ty = 0;
+    resetOv();
+    applyPhoto();
+    toast('사진을 지웠어요. 사진은 저장되지 않았어요');
+  });
+
+  $('zoomRange').addEventListener('input', function () { state.zoom = parseInt(this.value, 10) || 100; applyTransform(); });
+  $('txRange').addEventListener('input', function () { state.tx = parseInt(this.value, 10) || 0; applyTransform(); });
+  $('tyRange').addEventListener('input', function () { state.ty = parseInt(this.value, 10) || 0; applyTransform(); });
+  $('adjustReset').addEventListener('click', function () {
+    state.zoom = 100; state.tx = 0; state.ty = 0;
+    $('zoomRange').value = '100'; $('txRange').value = '0'; $('tyRange').value = '0';
+    applyTransform();
+  });
+
+  /* ---------- 내 사진에 입혀보기 조정 ---------- */
+  $('modeOverlayBtn').addEventListener('click', function () { setMode('overlay'); });
+  $('modeCompareBtn').addEventListener('click', function () { setMode('compare'); });
+  $('ovSize').addEventListener('input', function () { state.ov.size = parseInt(this.value, 10) || 100; applyOvTransform(); });
+  $('ovX').addEventListener('input', function () { state.ov.x = parseInt(this.value, 10) || 0; applyOvTransform(); });
+  $('ovY').addEventListener('input', function () { state.ov.y = parseInt(this.value, 10) || 0; applyOvTransform(); });
+  $('ovRot').addEventListener('input', function () { state.ov.rot = parseInt(this.value, 10) || 0; applyOvTransform(); });
+  $('ovOpacity').addEventListener('input', function () { state.ov.opacity = parseInt(this.value, 10) || 85; applyOvTransform(); });
+  $('ovFlip').addEventListener('click', function () { state.ov.flip = !state.ov.flip; applyOvTransform(); });
+  $('ovReset').addEventListener('click', function () { resetOv(); toast('처음 위치로 되돌렸어요'); });
+
+  var ovDrag = null;
+  var ovStage = $('ovStage');
+  ovStage.addEventListener('pointerdown', function (ev) {
+    if (!state.userPhoto) return;
+    var rect = ovStage.getBoundingClientRect();
+    ovDrag = { id: ev.pointerId, x: ev.clientX, y: ev.clientY, ox: state.ov.x, oy: state.ov.y, w: rect.width || 1 };
+    try { ovStage.setPointerCapture(ev.pointerId); } catch (e) {}
+    ovStage.classList.add('is-dragging');
+    if (ev.preventDefault) ev.preventDefault();
+  });
+  ovStage.addEventListener('pointermove', function (ev) {
+    if (!ovDrag || ev.pointerId !== ovDrag.id) return;
+    var nx = Math.round(ovDrag.ox + (ev.clientX - ovDrag.x) / ovDrag.w * 100);
+    var ny = Math.round(ovDrag.oy + (ev.clientY - ovDrag.y) / ovDrag.w * 100);
+    state.ov.x = Math.max(-50, Math.min(50, nx));
+    state.ov.y = Math.max(-50, Math.min(50, ny));
+    syncOvInputs();
+    applyOvTransform();
+  });
+  function endOvDrag(ev) {
+    if (!ovDrag) return;
+    if (ev && ev.pointerId !== undefined && ev.pointerId !== ovDrag.id) return;
+    ovDrag = null;
+    ovStage.classList.remove('is-dragging');
+  }
+  ovStage.addEventListener('pointerup', endOvDrag);
+  ovStage.addEventListener('pointercancel', endOvDrag);
+  $('tintOpacity').addEventListener('input', function () {
+    state.tintOpacity = parseInt(this.value, 10);
+    if (isNaN(state.tintOpacity)) state.tintOpacity = 45;
+    updateTint();
+  });
+  $('comboSave').addEventListener('click', saveCombo);
+  $('comboMemo').addEventListener('keydown', function (ev) { if (ev.key === 'Enter') { ev.preventDefault(); saveCombo(); } });
+  $('favOnlyBtn').addEventListener('click', function () {
+    state.favOnly = !state.favOnly;
+    this.setAttribute('aria-pressed', state.favOnly ? 'true' : 'false');
+    renderCatalog();
+  });
+  $('compareToggle').addEventListener('click', function () {
+    state.compare = !state.compare;
+    if (state.compare) state.compareSeason = CONTRAST[state.season];
+    updateDrape();
+  });
+  $('quizSubmit').addEventListener('click', submitQuiz);
+  $('copyCard').addEventListener('click', copyCard);
+  $('sheetClose').addEventListener('click', closeSheet);
+  $('sheetBack').addEventListener('click', function (ev) { if (ev.target === $('sheetBack')) closeSheet(); });
+  document.addEventListener('keydown', function (ev) {
+    if (ev.key === 'Escape' && !$('sheetBack').hidden) closeSheet();
+  });
+
+  /* ---------- 문서 전체 클릭 처리 ---------- */
+  document.addEventListener('click', function (ev) {
+    var t = ev.target;
+    if (!t || !t.closest) return;
+    var a;
+    if ((a = t.closest('[data-tab]'))) { showTab(a.getAttribute('data-tab')); return; }
+    if ((a = t.closest('[data-fav]'))) { toggleFav(parseInt(a.getAttribute('data-fav'), 10)); return; }
+    if ((a = t.closest('[data-open]'))) { openSheet(parseInt(a.getAttribute('data-open'), 10)); return; }
+    if ((a = t.closest('[data-compare]'))) { gotoCompare(parseInt(a.getAttribute('data-compare'), 10)); return; }
+    if ((a = t.closest('[data-remove]'))) { removeFav(parseInt(a.getAttribute('data-remove'), 10)); return; }
+    if ((a = t.closest('[data-strip]'))) { setStyle(parseInt(a.getAttribute('data-strip'), 10)); return; }
+    if ((a = t.closest('[data-face]'))) {
+      state.face = a.getAttribute('data-face');
+      var fcs = document.querySelectorAll('[data-face]');
+      for (var i = 0; i < fcs.length; i++) fcs[i].setAttribute('aria-pressed', fcs[i].getAttribute('data-face') === state.face ? 'true' : 'false');
+      renderCatalog();
+      return;
+    }
+    if ((a = t.closest('[data-tint]'))) { state.tintKey = a.getAttribute('data-tint'); updateTint(); return; }
+    if ((a = t.closest('[data-season]'))) {
+      state.season = a.getAttribute('data-season');
+      if (state.compareSeason === state.season) state.compareSeason = CONTRAST[state.season];
+      updateDrape();
+      return;
+    }
+    if ((a = t.closest('[data-swatch]'))) { state.swatch = parseInt(a.getAttribute('data-swatch'), 10) || 0; updateDrape(); return; }
+    if ((a = t.closest('[data-compare-season]'))) { state.compareSeason = a.getAttribute('data-compare-season'); updateDrape(); return; }
+    if ((a = t.closest('[data-q]'))) {
+      var qi = parseInt(a.getAttribute('data-q'), 10);
+      var oi = parseInt(a.getAttribute('data-o'), 10);
+      state.answers[qi] = oi;
+      var card = a.closest('.quiz-card');
+      if (card) {
+        var opts = card.querySelectorAll('.opt');
+        for (var j = 0; j < opts.length; j++) opts[j].setAttribute('aria-pressed', parseInt(opts[j].getAttribute('data-o'), 10) === oi ? 'true' : 'false');
+      }
+      updateQuizSubmit();
+      return;
+    }
+    if ((a = t.closest('[data-retry]'))) { retryQuiz(); return; }
+    if ((a = t.closest('[data-goto]'))) { showTab(a.getAttribute('data-goto')); return; }
+    if ((a = t.closest('[data-use-hair]'))) {
+      var key = a.getAttribute('data-use-hair');
+      state.tintKey = HAIR_BY[key] ? key : 'none';
+      updateTint();
+      showTab('studio');
+      toast('‘' + HAIR_BY[state.tintKey].name + '’ 색감을 거울 앞에 적용했어요');
+      return;
+    }
+  });
+
+  /* ================================================================
+     12. 시작
+  ================================================================ */
+  buildFaceChips();
+  renderCatalog();
+  buildStrip();
+  buildTintChips();
+  buildSeasonTabs();
+  setStyle(1);
+  applyPhoto();
+  setMode('overlay');
+  updateTint();
+  updateDrape();
+  renderQuiz();
+  if (state.result) renderResult(state.result);
+  renderSaved();
+  showTab('catalog');
+  updateSoundUI();
+})();
+</script>
+</body>
+</html>
