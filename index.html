@@ -234,7 +234,7 @@ label.btn{cursor:pointer}
 .ov-photo{position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:50% 30%; pointer-events:none}
 .ov-hair{position:absolute; left:50%; top:50%; width:100%; aspect-ratio:1/1; transform-origin:center center; pointer-events:none; will-change:transform}
 .ov-hair img{display:block; width:100%; height:100%; pointer-events:none; -webkit-user-drag:none}
-.ov-hair .tint{position:absolute; inset:0; mix-blend-mode:color; opacity:0; pointer-events:none}
+.ov-hair .tint{position:absolute; inset:0; mix-blend-mode:color; opacity:0; pointer-events:none; -webkit-mask-size:100% 100%; mask-size:100% 100%; -webkit-mask-repeat:no-repeat; mask-repeat:no-repeat}
 .ov-caption{margin:10px 2px 2px; text-align:center; font-size:15.5px; font-weight:700; color:var(--ink); line-height:1.4}
 .ov-caption small{display:block; margin-top:2px; font-weight:500; font-size:12.5px; color:var(--ink-2)}
 .ov-btns{display:flex; gap:8px; flex-wrap:wrap; margin-top:8px}
@@ -1318,6 +1318,9 @@ label.btn{cursor:pointer}
     $('styleCaption').innerHTML = 'No.' + pad2(id) + ' ' + esc(s.name) + '<small>선택한 스타일</small>';
     $('ovStyle').src = ovStyleImg(id);
     $('ovStyle').alt = s.name + ' 헤어스타일';
+    var ovMask = 'url(' + ovStyleImg(id) + ')';
+    $('ovTint').style.webkitMaskImage = ovMask;
+    $('ovTint').style.maskImage = ovMask;
     $('ovCaption').innerHTML = 'No.' + pad2(id) + ' ' + esc(s.name) + '<small>손가락으로 끌어 위치를 맞춰 보세요</small>';
     var btns = $('strip').querySelectorAll('.strip-btn');
     for (var i = 0; i < btns.length; i++) {
